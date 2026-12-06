@@ -30,6 +30,31 @@ export const projects: Project[] = [
     images: ["/images/projects/regroove.gif"],
   },
   {
+    id: "googleform-autofill",
+    title: "Google Form Autofill",
+    description:
+      "엑셀 파일 형태의 데이터를 사용하여 Google Form을 자동 입력해주는 웹입 니다.",
+    longDescription:
+      "Google Form에 엑셀 파일 형태의 데이터를 자동으로 입력해주는 웹 애플리케이션입니다. Google Form의 구조를 분석하고, 사용자가 업로드한 엑셀 데이터를 기반으로 각 필드에 맞게 자동으로 입력을 수행합니다. 이를 통해 반복적인 데이터 입력 작업을 효율적으로 처리할 수 있습니다.",
+    highlights: [
+      "엑셀 파일 업로드 및 데이터 파싱 기능 구현",
+      "Google Form 구조 분석 및 자동 입력 로직 개발",
+      "사용자 친화적인 인터페이스 설계로 데이터 입력 과정 간소화",
+    ],
+    category: "personal",
+    techStack: [
+      "Next.js",
+      "TypeScript",
+      "netlify",
+      "Tailwind CSS",
+      "shadcn/ui",
+    ],
+    deployUrl: "https://googleform-autofill.netlify.app/",
+    githubUrl: "https://github.com/b-choung/googleform-autofill",
+    period: "2026.07",
+    images: ["/images/projects/googleform-autofill.png"],
+  },
+  {
     id: "portfolio",
     title: "포트폴리오 웹사이트",
     description:
