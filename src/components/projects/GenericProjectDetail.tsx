@@ -6,7 +6,6 @@ import ProjectMetadata from "./ProjectMetadata";
 import ProjectLinks from "./ProjectLinks";
 import ProjectFigure from "./ProjectFigure";
 import ProjectSection from "./ProjectSection";
-import ProjectNavigation from "./ProjectNavigation";
 import ProjectClosing from "./ProjectClosing";
 
 // All four generic-layout projects now share the same doodle canvas size.
@@ -88,7 +87,6 @@ export default function GenericProjectDetail({
       </div>
 
       <div className="max-w-200 mx-auto">
-        <ProjectNavigation nextLabel="All projects" nextHref="/#work" />
         <ProjectClosing />
       </div>
     </main>

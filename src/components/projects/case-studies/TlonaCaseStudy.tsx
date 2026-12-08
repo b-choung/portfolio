@@ -6,7 +6,6 @@ import ProjectFigure from "../ProjectFigure";
 import ProjectSection from "../ProjectSection";
 import ProjectDiagram from "../ProjectDiagram";
 import ProjectTakeaway from "../ProjectTakeaway";
-import ProjectNavigation from "../ProjectNavigation";
 import ProjectClosing from "../ProjectClosing";
 
 const ACCENT = "lavender";
@@ -81,8 +80,6 @@ export default function TlonaCaseStudy({ project }: { project: Project }) {
           </ProjectSection>
 
           <ProjectTakeaway
-            eyebrow="A Little Takeaway"
-            statement="Good code is built to grow."
             accent={ACCENT}
             description="1명이 짠 구조 위에서 4명이 계속 일할 수 있어야 좋은 코드라고 생각합니다."
           />
@@ -90,7 +87,6 @@ export default function TlonaCaseStudy({ project }: { project: Project }) {
       </div>
 
       <div className="max-w-200 mx-auto">
-        <ProjectNavigation nextLabel="AR Navigation Admin." nextHref="/projects/alice-admin" />
         <ProjectClosing />
       </div>
     </main>

@@ -6,7 +6,6 @@ import ProjectFigure from "../ProjectFigure";
 import ProjectSection from "../ProjectSection";
 import ProjectDiagram from "../ProjectDiagram";
 import ProjectTakeaway from "../ProjectTakeaway";
-import ProjectNavigation from "../ProjectNavigation";
 import ProjectClosing from "../ProjectClosing";
 
 const ACCENT = "lime";
@@ -72,12 +71,11 @@ export default function AliceAdminCaseStudy({ project }: { project: Project }) {
             />
           </ProjectSection>
 
-          <ProjectTakeaway eyebrow="A Little Takeaway" statement="Clarity is a feature." accent={ACCENT} />
+          <ProjectTakeaway accent={ACCENT} description="Clarity is a feature." />
         </div>
       </div>
 
       <div className="max-w-200 mx-auto">
-        <ProjectNavigation nextLabel="Landing & Recruitment." nextHref="/projects/stockfolio" />
         <ProjectClosing />
       </div>
     </main>

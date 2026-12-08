@@ -8,7 +8,6 @@ import ProjectSection from "../ProjectSection";
 import ProjectGallery from "../ProjectGallery";
 import ProjectDiagram from "../ProjectDiagram";
 import ProjectTakeaway from "../ProjectTakeaway";
-import ProjectNavigation from "../ProjectNavigation";
 import ProjectClosing from "../ProjectClosing";
 
 const ACCENT = "butter";
@@ -78,12 +77,11 @@ export default function MinihubCaseStudy({ project }: { project: Project }) {
             <ProjectDiagram accent={ACCENT} steps={["App Registry", "App A", "App B", "App C"]} />
           </ProjectSection>
 
-          <ProjectTakeaway eyebrow="Experiment Notes" statement="Make. Break. Doodle." accent={ACCENT} />
+          <ProjectTakeaway accent={ACCENT} description="Make. Break. Doodle." />
         </div>
       </div>
 
       <div className="max-w-200 mx-auto">
-        <ProjectNavigation nextLabel="AUTO FILL." nextHref="/projects/googleform-autofill" />
         <ProjectClosing />
       </div>
     </main>

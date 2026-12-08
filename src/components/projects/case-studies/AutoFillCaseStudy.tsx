@@ -7,7 +7,6 @@ import ProjectFigure from "../ProjectFigure";
 import ProjectSection from "../ProjectSection";
 import ProjectDiagram from "../ProjectDiagram";
 import ProjectTakeaway from "../ProjectTakeaway";
-import ProjectNavigation from "../ProjectNavigation";
 import ProjectClosing from "../ProjectClosing";
 
 const ACCENT = "lime";
@@ -64,12 +63,11 @@ export default function AutoFillCaseStudy({ project }: { project: Project }) {
             <ProjectDiagram accent={ACCENT} steps={["Upload", "Map", "Generate"]} />
           </ProjectSection>
 
-          <ProjectTakeaway eyebrow="Experiment Notes" statement="Automate the boring bits." accent={ACCENT} />
+          <ProjectTakeaway accent={ACCENT} description="Automate the boring bits." />
         </div>
       </div>
 
       <div className="max-w-200 mx-auto">
-        <ProjectNavigation nextLabel="All projects" nextHref="/#work" />
         <ProjectClosing />
       </div>
     </main>
