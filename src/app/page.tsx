@@ -3,6 +3,7 @@ import SelectedWorkSection from "@/components/home/work/SelectedWorkSection";
 import PlaygroundSection from "@/components/home/playground/PlaygroundSection";
 import AboutPreviewSection from "@/components/home/about-preview/AboutPreviewSection";
 import NotesSection from "@/components/home/notes/NotesSection";
+import ResumeDownloadSection from "@/components/home/resume/ResumeDownloadSection";
 import ContactSection from "@/components/home/contact/ContactSection";
 import Footer from "@/components/home/footer/Footer";
 import Reveal from "@/components/common/Reveal";
@@ -36,6 +37,10 @@ export default function Home() {
 
       <Reveal>
         <NotesSection />
+      </Reveal>
+
+      <Reveal>
+        <ResumeDownloadSection />
       </Reveal>
 
       <div id="contact">
