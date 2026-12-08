@@ -30,7 +30,7 @@ export default async function ProjectDetailPage({
   const categoryLabel = project.category === "company" ? "회사 프로젝트" : "개인 프로젝트";
 
   return (
-    <main className="flex-1 px-6 pt-28 pb-24 max-w-3xl mx-auto w-full">
+    <main className="flex-1 px-6 pt-12 pb-24 max-w-3xl mx-auto w-full">
       <BackButton />
 
       {/* Header — open, no card */}

@@ -233,6 +233,39 @@
     outline-offset: 4px;
     border-radius: 4px;
   }
+
+  /* NavBar links — plain text by default; a hand-drawn lavender underline
+     draws in on hover and stays on the current page's link. Kept separate
+     from .ink-underline (straight line, currentColor) used elsewhere. */
+  .nav-link {
+    position: relative;
+    padding-bottom: 2px;
+  }
+  .nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -2px;
+    height: 6px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 10'%3E%3Cpath d='M2 6 Q25 1 50 5 T98 4' stroke='%239B83CB' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .nav-link:hover::after,
+  .nav-link[aria-current="page"]::after {
+    transform: scaleX(1);
+  }
+  /* Accessibility focus ring is deliberately distinct from the decorative
+     hover/active underline above, not a reuse of it. */
+  .nav-link:focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 4px;
+    border-radius: 2px;
+  }
 }
 
 @keyframes sticker-kick-code {
@@ -329,6 +362,9 @@
   }
   .sticker-interactive {
     animation: none !important;
+    transition: none !important;
+  }
+  .nav-link::after {
     transition: none !important;
   }
 }

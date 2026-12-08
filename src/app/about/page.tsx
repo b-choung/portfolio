@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 
 export default function AboutPage() {
   return (
-    <main className="flex-1 pt-16">
+    <main className="flex-1">
       <AboutHero />
 
       <Reveal>
