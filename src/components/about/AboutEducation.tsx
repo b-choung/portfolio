@@ -17,7 +17,11 @@ const TYPE_ICON: Record<Education["category"], "university" | "training"> = {
 
 /** Document-style list — a recognizable name leads (school for a degree,
  * the course itself for training), everything else follows underneath. */
-export default function AboutEducation({ educations }: { educations: Education[] }) {
+export default function AboutEducation({
+  educations,
+}: {
+  educations: Education[];
+}) {
   return (
     <SectionWrapper spacing="loose">
       <header className="mb-10 md:mb-14 max-w-xl">
@@ -25,7 +29,9 @@ export default function AboutEducation({ educations }: { educations: Education[]
         <h2 className="font-display font-bold text-3xl md:text-4xl tracking-tight text-ink mb-3">
           Always a student.
         </h2>
-        <p className="text-muted-foreground">Learning didn&apos;t stop at graduation.</p>
+        <p className="text-muted-foreground">
+          Learning didn&apos;t stop at graduation.
+        </p>
       </header>
 
       <div className="max-w-2xl">
@@ -44,14 +50,18 @@ export default function AboutEducation({ educations }: { educations: Education[]
                 <p className="font-mono text-[11px] md:text-xs tracking-widest uppercase text-muted-foreground mb-1.5">
                   {TYPE_LABEL[item.category]}
                 </p>
-                <h3 className="font-display font-semibold text-[22px] md:text-2xl text-ink mb-1">{heading}</h3>
+                <h3 className="font-display font-semibold text-[22px] md:text-2xl text-ink mb-1">
+                  {heading}
+                </h3>
                 <p className="text-ink text-[15px] md:text-base">{subtext}</p>
                 {item.description && (
-                  <p className="text-sm text-muted-foreground mt-1.5 max-w-xl leading-relaxed">
+                  <p className="text-sm text-muted-foreground mt-1.5 max-w-full leading-relaxed">
                     {item.description}
                   </p>
                 )}
-                <p className="font-mono text-xs text-muted-foreground mt-2">{item.period}</p>
+                <p className="font-mono text-xs text-muted-foreground mt-2">
+                  {item.period}
+                </p>
               </div>
             </div>
           );
