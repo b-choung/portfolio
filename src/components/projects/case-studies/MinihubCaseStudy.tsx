@@ -54,8 +54,8 @@ export default function MinihubCaseStudy({ project }: { project: Project }) {
             caption="Fig. 01"
             src={project.images?.[0]}
             alt={project.title}
-            width={1241}
-            height={668}
+            width={1672}
+            height={941}
             className="mb-16 md:mb-20"
           />
 

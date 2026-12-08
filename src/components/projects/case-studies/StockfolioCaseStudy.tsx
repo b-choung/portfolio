@@ -40,8 +40,8 @@ export default function StockfolioCaseStudy({ project }: { project: Project }) {
             caption="Fig. 01"
             src={project.images?.[0]}
             alt={project.title}
-            width={724}
-            height={454}
+            width={1672}
+            height={941}
             className="mb-16 md:mb-20"
           />
 

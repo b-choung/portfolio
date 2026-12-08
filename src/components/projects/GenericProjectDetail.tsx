@@ -9,10 +9,8 @@ import ProjectSection from "./ProjectSection";
 import ProjectNavigation from "./ProjectNavigation";
 import ProjectClosing from "./ProjectClosing";
 
-const IMAGE_SIZE: Record<string, { width: number; height: number }> = {
-  "/images/projects/22percent.png": { width: 788, height: 669 },
-  "/images/projects/mango.png": { width: 908, height: 520 },
-};
+// All four generic-layout projects now share the same doodle canvas size.
+const IMAGE_SIZE = { width: 1672, height: 941 };
 
 /**
  * The shared editorial layout for projects outside the six curated case
@@ -29,7 +27,7 @@ export default function GenericProjectDetail({
   const typeLabel =
     project.category === "company" ? "PROFESSIONAL PROJECT" : "THE LITTLE LAB";
   const image = project.images?.[0];
-  const imageSize = image ? IMAGE_SIZE[image] : undefined;
+  const imageSize = image ? IMAGE_SIZE : undefined;
 
   return (
     <main className="flex-1 px-6 md:px-10 lg:px-16 pt-12 pb-24 max-w-300 mx-auto w-full">

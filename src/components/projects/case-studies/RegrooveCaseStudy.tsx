@@ -43,8 +43,8 @@ export default function RegrooveCaseStudy({ project }: { project: Project }) {
             caption="Fig. 01"
             src={project.images?.[0]}
             alt={project.title}
-            width={1794}
-            height={1000}
+            width={1536}
+            height={1024}
             className="mb-16 md:mb-20"
           />
 

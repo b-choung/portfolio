@@ -44,8 +44,8 @@ export default function AutoFillCaseStudy({ project }: { project: Project }) {
             caption="Fig. 01"
             src={project.images?.[0]}
             alt={project.title}
-            width={889}
-            height={938}
+            width={1672}
+            height={941}
             className="mb-16 md:mb-20"
           />
 
