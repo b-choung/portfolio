@@ -2,6 +2,23 @@ import { Project } from "@/types/project";
 
 export const projects: Project[] = [
   {
+    id: "wobble-doodle",
+    title: "Wobble Doodle - 개인 기술 블로그",
+    description: "Next.js 기반의 개인 기술 블로그입니다.",
+    longDescription:
+      "Next.js 15 App Router와 React 19를 기반으로 구축한 개인 기술 블로그입니다. Tailwind CSS 4와 shadcn/ui를 활용하여 디자인 시스템을 구성하고, Claude AI를 통해 콘텐츠 작성과 코드 리뷰를 진행했습니다.",
+    highlights: [
+      "Next.js 15 App Router + React 19 기반 구축",
+      "Tailwind CSS 4 + shadcn/ui로 디자인 시스템 구성",
+      "Claude AI로 콘텐츠 작성 및 코드 리뷰 진행",
+    ],
+    category: "personal",
+    techStack: ["Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui"],
+    deployUrl: "https://wobble-doodle.vercel.app/",
+    githubUrl: "https://github.com/b-choung/wobble-doodle",
+    period: "2026.12",
+  },
+  {
     id: "regroove",
     title: "REGROOVE - 채용 공고 통합 트래커",
     description: "칸반 보드 형식의 채용 공고 통합 트래커입니다.",
