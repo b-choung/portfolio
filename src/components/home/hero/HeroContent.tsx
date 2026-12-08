@@ -33,8 +33,7 @@ export default function HeroContent() {
 
       <p className="mt-8 text-ink text-lg md:text-xl leading-relaxed">
         A little bit of code,
-        <br />
-        a little bit of whimsy.
+        <br />a little bit of whimsy.
       </p>
 
       <a

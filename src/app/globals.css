@@ -234,6 +234,20 @@
     border-radius: 4px;
   }
 
+  /* Hand-drawn capsule CTAs (About / Visit) — a light rotation on hover,
+     never a floating/bounce loop. See DoodleCapsuleLink.tsx. */
+  .doodle-capsule-link {
+    transition: transform 0.2s ease-out;
+  }
+  .doodle-capsule-link:hover {
+    transform: rotate(-1.5deg) scale(1.03);
+  }
+  .doodle-capsule-link:focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 3px;
+    border-radius: 999px;
+  }
+
   /* NavBar links — plain text by default; a hand-drawn lavender underline
      draws in on hover and stays on the current page's link. Kept separate
      from .ink-underline (straight line, currentColor) used elsewhere. */
@@ -401,6 +415,9 @@
     transition: none !important;
   }
   .curiosity-sticker-shape {
+    transition: none !important;
+  }
+  .doodle-capsule-link {
     transition: none !important;
   }
 }

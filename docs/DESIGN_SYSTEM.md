@@ -292,6 +292,42 @@ Caveat는 필수 폰트가 아니며 손글씨 표현이 필요한
 필요한 컴포넌트만 구현합니다.
 사용되지 않는 장식 컴포넌트를 미리 생성하지 않습니다.
 
+### Implemented Doodle Components (Work Page Bottom Section)
+
+Home 하단 섹션(More than just code. / Scribbles & Notes / Let's make
+something. / Footer) 리디자인에서 추가된 공통 컴포넌트입니다.
+`src/components/common/`에 위치합니다.
+
+- `DoodleAccentMarks` — 3개의 짧은 손그림 강조선 묶음(stroke-width 4).
+  `rotate` prop으로 방향을 바꿔 여러 위치(하이라이트 옆, 제목 옆, CTA 옆)에
+  재사용합니다. path/굵기는 승인된 `public/doodles/doodle-accent.svg`
+  에셋과 동일합니다.
+- `DoodleSparkle` — 작은 네 꼭짓점 반짝임 장식.
+- `DoodleHeart` — 손그림 하트 (Peach, "always happy to chat" 옆 전용).
+- `DoodleUnderline` — `preserveAspectRatio="none"`으로 늘어나는 물결
+  밑줄(stroke-width 6). 제목 너비에 맞춰 자동으로 늘어납니다
+  (`doodle-wave.svg`와 동일한 path, IrregularHighlight와 동일한 스트레치
+  기법).
+- `DoodleWaveDivider` — Footer의 손그림 구분선. 역시 폭에 맞춰 늘어납니다.
+- `DoodleBrushHighlight` — 형광펜 브러시 강조. 둥근 선 3개를 살짝 다른
+  높이/곡률로 겹쳐 그려 "자연스럽게 겹쳐 칠한" 유기적 형태를 냅니다
+  (`doodle-highlight-butter.svg`/`-lime.svg`와 동일한 path, stroke-width
+  18). 같은 역할의 `IrregularHighlight`(단일 fill 블롭)는 Hero/About
+  Toolbox에서도 쓰이므로 건드리지 않고 별도 컴포넌트로 분리했습니다.
+- `DoodleCurvedArrow` — About CTA를 가리키는 곡선 화살표
+  (`doodle-arrow.svg`와 동일한 path). 같은 역할을 하는 `Doodle`의
+  `variant="arrow"`는 About 페이지 Experience 섹션에서도 쓰이므로 역시
+  건드리지 않고 분리했습니다.
+- `DoodleCapsuleLink` — 손그림 느낌의 비정형 캡슐 CTA 버튼
+  (About CTA / Visit CTA에서 공용, 패딩·글자 크기는 `contentClassName`으로
+  콜사이트마다 다르게). `isolate` 필수 — 배경 SVG가 `-z-10`이라 새 stacking
+  context 없이는 엉뚱한 요소 뒤로 밀릴 수 있습니다.
+
+Notebook/Laptop & Coffee 일러스트는 더 이상 직접 그린 SVG가 아니라 승인된
+PNG 에셋(`public/doodles/doodle-notebook.png`,
+`public/doodles/doodle-laptop-coffee.png`)을 `next/image`로 그대로
+사용합니다 — 장식용이라 `alt=""`.
+
 ## 8. UI Components
 
 ### Buttons
