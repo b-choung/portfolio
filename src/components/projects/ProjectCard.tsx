@@ -1,6 +1,5 @@
+import Image from "next/image";
 import { Project } from "@/types/project";
-import { Badge } from "@/components/ui/badge";
-import { FiGithub, FiExternalLink } from "react-icons/fi";
 import ViewTransitionLink from "@/components/common/ViewTransitionLink";
 
 interface ProjectCardProps {
@@ -8,70 +7,45 @@ interface ProjectCardProps {
   index: number;
 }
 
+/** Image-led card for Playground. Real screenshot when we have one; a flat
+ * lavender cover (per DESIGN_SYSTEM's "project cover" color) otherwise —
+ * never a fabricated placeholder image. */
 export default function ProjectCard({ project, index }: ProjectCardProps) {
+  const cover = project.images?.[0];
+  const tilt = index % 2 === 0 ? "group-hover:-rotate-1" : "group-hover:rotate-1";
+
   return (
-    <div className="group surface surface-hover rounded-2xl p-6 flex flex-col gap-4">
-      <div className="flex items-start justify-between gap-3">
-        <div>
-          <span className="badge-pill mb-2">{String(index).padStart(2, "0")}</span>
-          <h3
-            className="font-display font-semibold text-xl text-foreground"
-            style={{ viewTransitionName: `project-title-${project.id}` } as React.CSSProperties}
-          >
-            {project.title}
-          </h3>
-          <p className="text-xs text-muted-foreground font-mono mt-1 tracking-widest">
-            {project.period}
-          </p>
-        </div>
-        <div className="flex gap-2 shrink-0 pt-1">
-          {project.githubUrl && (
-            <a
-              href={project.githubUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-muted-foreground hover:text-primary transition-colors"
-              aria-label="GitHub"
-            >
-              <FiGithub size={18} />
-            </a>
-          )}
-          {project.deployUrl && (
-            <a
-              href={project.deployUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-muted-foreground hover:text-primary transition-colors"
-              aria-label="배포 링크"
-            >
-              <FiExternalLink size={18} />
-            </a>
-          )}
-        </div>
+    <ViewTransitionLink href={`/projects/${project.id}`} className="group block">
+      <div className={`relative aspect-4/3 overflow-hidden rounded-xl mb-4 transition-transform duration-300 ${tilt}`}>
+        {cover ? (
+          <Image
+            src={cover}
+            alt=""
+            fill
+            className="object-cover transition-transform duration-500 group-hover:scale-105"
+          />
+        ) : (
+          <div className="accent-lavender w-full h-full bg-(--accent-bg) flex items-center justify-center">
+            <span className="font-display font-semibold text-3xl text-ink/70">
+              {String(index).padStart(2, "0")}
+            </span>
+          </div>
+        )}
       </div>
 
-      <p className="text-sm text-muted-foreground leading-relaxed flex-1">
-        {project.description}
-      </p>
-
-      <div className="flex flex-wrap gap-2">
-        {project.techStack.map((tech) => (
-          <Badge
-            key={tech}
-            variant="secondary"
-            className="text-xs bg-white/8 text-foreground/80 hover:bg-white/12 rounded-full"
-          >
-            {tech}
-          </Badge>
-        ))}
-      </div>
-
-      <ViewTransitionLink
-        href={`/projects/${project.id}`}
-        className="ink-underline text-xs font-mono text-primary self-start tracking-widest uppercase"
+      <span className="font-hand text-sm text-muted-foreground -rotate-2 inline-block mb-1">
+        lab note #{String(index).padStart(2, "0")}
+      </span>
+      <h3
+        className="font-display font-semibold text-lg text-foreground"
+        style={{ viewTransitionName: `project-title-${project.id}` } as React.CSSProperties}
       >
-        자세히 보기
-      </ViewTransitionLink>
-    </div>
+        {project.title}
+      </h3>
+      <p className="text-sm text-muted-foreground leading-relaxed mt-1 mb-2">{project.description}</p>
+      <p className="text-xs font-mono text-muted-foreground tracking-wide">
+        {project.techStack.join(" · ")}
+      </p>
+    </ViewTransitionLink>
   );
 }

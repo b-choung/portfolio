@@ -1,52 +1,58 @@
-import TypewriterRole from "./TypewriterRole";
-import KineticText from "@/components/common/KineticText";
-import GlowBlob from "@/components/common/GlowBlob";
+import Doodle from "@/components/common/Doodle";
+import HighlightText from "@/components/common/HighlightText";
 import { personal } from "@/data/personal";
 
 export default function HeroSection() {
   return (
-    <section className="tone-violet relative flex flex-col justify-center min-h-dvh px-6 md:px-20 overflow-hidden">
-      <GlowBlob tone="violet" size={520} className="-top-40 -left-40 opacity-80" />
-      <GlowBlob tone="sky" size={420} className="bottom-0 right-0 opacity-60" />
+    <section className="accent-butter relative flex flex-col justify-center min-h-dvh px-6 md:px-20 py-32 overflow-hidden">
+      <div className="dot-pattern absolute inset-0 opacity-40 mask-[radial-gradient(ellipse_60%_60%_at_30%_30%,black,transparent)]" />
 
-      <span className="badge-pill mb-8 w-fit">
-        <span className="w-1.5 h-1.5 rounded-full bg-(--tone)" />
-        Frontend Developer
-      </span>
-
-      <KineticText
-        as="h1"
-        className="font-display font-bold text-6xl md:text-8xl lg:text-[8rem] leading-[0.95] tracking-tight mb-6 max-w-4xl"
-      >
-        {personal.name}
-      </KineticText>
-
-      <p className="font-display text-2xl md:text-3xl mb-8 text-muted-foreground">
-        <TypewriterRole />
-      </p>
-
-      <p className="text-muted-foreground text-lg md:text-xl leading-relaxed max-w-xl mb-10">
-        {personal.bio.split("\n").map((line, i) => (
-          <span key={i}>
-            {line}
-            {i < personal.bio.split("\n").length - 1 && <br />}
+      <div className="relative">
+        <div className="flex items-center gap-3 mb-8">
+          <span className="badge-pill">{personal.roles[0]}</span>
+          <span
+            className="font-hand text-xl text-muted-foreground -rotate-3 inline-block"
+            aria-hidden
+          >
+            {"</>"}
           </span>
-        ))}
-      </p>
+        </div>
 
-      <div className="flex items-center gap-3">
-        <a
-          href="#projects"
-          className="inline-flex items-center rounded-full bg-primary text-primary-foreground text-sm font-medium px-6 py-3 hover:opacity-90 transition-opacity"
-        >
-          프로젝트 보기
-        </a>
-        <a
-          href={`mailto:${personal.email}`}
-          className="inline-flex items-center rounded-full border border-border text-sm font-medium px-6 py-3 hover:border-primary/50 hover:text-primary transition-colors"
-        >
-          이메일 보내기
-        </a>
+        <p className="font-mono text-xs text-muted-foreground tracking-widest uppercase mb-3">
+          {personal.name} · b-choung
+        </p>
+
+        <h1 className="font-display font-bold text-5xl md:text-7xl leading-[1.05] tracking-tight mb-6 max-w-3xl">
+          <span className="relative inline-block">
+            Professionally
+            <Doodle
+              variant="underline"
+              width={280}
+              className="absolute left-0 -bottom-3 w-full h-auto text-butter"
+            />
+          </span>
+          <br />
+          curious. <HighlightText>Occasionally wobbly.</HighlightText>
+        </h1>
+
+        <p className="text-muted-foreground text-lg md:text-xl mb-2">
+          A little bit of code, a little bit of whimsy.
+        </p>
+
+        <div className="flex items-center gap-3">
+          <a
+            href="#work"
+            className="inline-flex items-center rounded-full bg-primary text-primary-foreground text-sm font-medium px-6 py-3 hover:opacity-90 transition-opacity"
+          >
+            Explore my work.
+          </a>
+          <a
+            href="/about"
+            className="inline-flex items-center rounded-full border border-ink/30 text-sm font-medium px-6 py-3 hover:border-ink hover:bg-muted transition-colors"
+          >
+            About me.
+          </a>
+        </div>
       </div>
     </section>
   );

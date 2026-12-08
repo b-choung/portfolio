@@ -1,21 +1,13 @@
 import { SkillCategory } from "@/types/skill";
 
+/** Editorial list row — no card, no per-skill chips. */
 export default function SkillGroup({ category }: { category: SkillCategory }) {
   return (
-    <div className="surface surface-hover rounded-2xl p-6">
-      <p className="font-display font-semibold text-lg text-primary mb-4">
+    <div className="flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-8 py-5 border-b border-border last:border-0">
+      <p className="font-mono text-xs tracking-[0.2em] uppercase text-muted-foreground sm:w-36 shrink-0">
         {category.label}
       </p>
-      <div className="flex flex-wrap gap-2">
-        {category.skills.map((skill) => (
-          <span
-            key={skill}
-            className="px-3 py-1.5 rounded-full text-sm text-foreground/80 border border-border hover:border-primary/50 hover:text-primary transition-colors"
-          >
-            {skill}
-          </span>
-        ))}
-      </div>
+      <p className="text-foreground leading-relaxed">{category.skills.join(" · ")}</p>
     </div>
   );
 }

@@ -1,6 +1,10 @@
 export const personal = {
   name: "정빛열음",
   email: "b.choung8@gmail.com",
+  siteUrl: "https://bchoung.netlify.app",
+  githubUrl: "https://github.com/b-choung",
+  wobbleDoodleUrl: "https://wobble-doodle.vercel.app",
+  signature: "Always a little work in progress.",
   roles: [
     "Frontend Developer",
     "Interactive UI Engineer",

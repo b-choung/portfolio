@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
-import { Inter, Space_Grotesk, JetBrains_Mono } from "next/font/google";
+import { Inter, Space_Grotesk, JetBrains_Mono, Caveat } from "next/font/google";
 import { personal } from "@/data/personal";
-import CustomCursor from "@/components/common/CustomCursor";
 import NavBar from "@/components/common/NavBar";
 import "./globals.css";
 
@@ -20,7 +19,13 @@ const jetbrainsMono = JetBrains_Mono({
   subsets: ["latin"],
 });
 
+const caveat = Caveat({
+  variable: "--font-caveat",
+  subsets: ["latin"],
+});
+
 export const metadata: Metadata = {
+  metadataBase: new URL(personal.siteUrl),
   title: `${personal.name} | Portfolio`,
   description: personal.metaDescription,
 };
@@ -33,10 +38,9 @@ export default function RootLayout({
   return (
     <html
       lang="ko"
-      className={`${inter.variable} ${spaceGrotesk.variable} ${jetbrainsMono.variable} h-full`}
+      className={`${inter.variable} ${spaceGrotesk.variable} ${jetbrainsMono.variable} ${caveat.variable} h-full`}
     >
       <body className="relative min-h-full flex flex-col">
-        <CustomCursor />
         <NavBar />
         {children}
       </body>

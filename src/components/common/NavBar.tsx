@@ -5,25 +5,24 @@ import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 
 const SECTIONS = [
-  { id: "skills", label: "Skills" },
-  { id: "experience", label: "Experience" },
-  { id: "projects", label: "Work" },
-  { id: "education", label: "Education" },
-  { id: "contact", label: "Contact" },
+  { id: "work", label: "Work" },
+  { id: "playground", label: "Playground" },
 ];
 
 export default function NavBar() {
   const pathname = usePathname();
   const router = useRouter();
   const isHome = pathname === "/";
+  const isAbout = pathname.startsWith("/about");
   const [active, setActive] = useState("");
-  const [scrolled, setScrolled] = useState(false);
+  const [scrolledPastTop, setScrolledPastTop] = useState(false);
+  const scrolled = scrolledPastTop || !isHome;
 
   useEffect(() => {
     if (!isHome) return;
 
     const handleScroll = () => {
-      setScrolled(window.scrollY > 8);
+      setScrolledPastTop(window.scrollY > 8);
 
       const line = window.scrollY + window.innerHeight * 0.35;
       let current = "";
@@ -39,23 +38,24 @@ export default function NavBar() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, [isHome]);
 
-  useEffect(() => {
-    if (!isHome) setScrolled(true);
-  }, [isHome]);
-
   const handleNavClick = (e: MouseEvent<HTMLAnchorElement>, id: string) => {
     if (!isHome) return;
     e.preventDefault();
     document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
   };
 
+  const navLinkClass = (isActive: boolean) =>
+    `px-3.5 py-1.5 rounded-full text-sm transition-colors ${
+      isActive ? "bg-muted text-foreground" : "text-muted-foreground hover:text-foreground"
+    }`;
+
   return (
     <header
       className={`fixed top-0 inset-x-0 z-50 transition-colors duration-300 ${
-        scrolled ? "surface-strong backdrop-blur-lg border-b" : "border-b border-transparent"
+        scrolled ? "bg-background border-b border-border" : "border-b border-transparent"
       }`}
     >
-      <nav className="max-w-6xl mx-auto w-full px-6 md:px-10 h-16 flex items-center justify-between">
+      <nav className="max-w-300 mx-auto w-full px-6 md:px-10 h-16 flex items-center justify-between">
         <Link
           href="/"
           onClick={(e) => {
@@ -67,10 +67,7 @@ export default function NavBar() {
           className="flex items-center gap-2 shrink-0"
           aria-label="홈으로"
         >
-          <span className="w-6 h-6 rounded-md bg-primary/15 border border-primary/30 flex items-center justify-center">
-            <span className="w-2 h-2 rounded-full bg-primary" />
-          </span>
-          <span className="font-display font-semibold text-sm tracking-tight">Portfolio</span>
+          <span className="font-display font-semibold text-base tracking-tight">b-choung.</span>
         </Link>
 
         <div className="hidden md:flex items-center gap-1">
@@ -79,15 +76,14 @@ export default function NavBar() {
               key={id}
               href={isHome ? `#${id}` : `/#${id}`}
               onClick={(e) => handleNavClick(e, id)}
-              className={`px-3.5 py-1.5 rounded-full text-sm transition-colors ${
-                active === id
-                  ? "bg-primary/15 text-primary"
-                  : "text-muted-foreground hover:text-foreground"
-              }`}
+              className={navLinkClass(active === id)}
             >
               {label}
             </Link>
           ))}
+          <Link href="/about" className={navLinkClass(isAbout)}>
+            About
+          </Link>
         </div>
 
         <button

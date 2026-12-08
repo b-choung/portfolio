@@ -1,6 +1,5 @@
 import { SkillCategory } from "@/types/skill";
 import SectionWrapper from "@/components/common/SectionWrapper";
-import SectionHeader from "@/components/common/SectionHeader";
 import SkillGroup from "./SkillGroup";
 
 export default function SkillsSection({
@@ -9,9 +8,12 @@ export default function SkillsSection({
   skillCategories: SkillCategory[];
 }) {
   return (
-    <SectionWrapper tone="mint">
-      <SectionHeader index="02" label="Skills" title="기술 스택" tone="mint" />
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[1fr_2fr_2fr] gap-5">
+    <SectionWrapper accent="lime" spacing="tight">
+      {/* Plain heading — typography only */}
+      <h2 className="font-display font-semibold text-3xl md:text-4xl tracking-tight text-foreground mb-10">
+        기술 스택
+      </h2>
+      <div className="max-w-2xl">
         {skillCategories.map((category) => (
           <SkillGroup key={category.id} category={category} />
         ))}

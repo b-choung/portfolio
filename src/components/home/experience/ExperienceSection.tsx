@@ -1,6 +1,6 @@
 import { Experience } from "@/types/experience";
 import SectionWrapper from "@/components/common/SectionWrapper";
-import SectionHeader from "@/components/common/SectionHeader";
+import Eyebrow from "@/components/common/Eyebrow";
 import ExperienceItem from "./ExperienceItem";
 
 export default function ExperienceSection({
@@ -9,8 +9,14 @@ export default function ExperienceSection({
   experiences: Experience[];
 }) {
   return (
-    <SectionWrapper tone="peach">
-      <SectionHeader index="03" label="Experience" title="경력" tone="peach" />
+    <SectionWrapper accent="peach" spacing="tight">
+      {/* Editorial split heading */}
+      <div className="flex items-end justify-between gap-6 mb-12">
+        <h2 className="font-display font-semibold text-3xl md:text-4xl tracking-tight text-foreground">
+          경력
+        </h2>
+        <Eyebrow>Experience</Eyebrow>
+      </div>
       <div className="max-w-3xl">
         {experiences.map((item, i) => (
           <ExperienceItem

@@ -1,6 +1,6 @@
 import { Experience } from "@/types/experience";
-import { Badge } from "@/components/ui/badge";
 
+/** Document-style timeline row — the dot/line is the only "device"; no card. */
 export default function ExperienceItem({
   item,
   isLast,
@@ -12,43 +12,27 @@ export default function ExperienceItem({
     <div className="flex gap-6">
       <div className="flex flex-col items-center">
         <div
-          className="w-3 h-3 rounded-full border-2 border-primary mt-1 shrink-0"
-          style={item.current ? { background: "var(--color-primary)" } : {}}
+          className="w-3 h-3 rounded-full border-2 border-foreground mt-1.5 shrink-0"
+          style={item.current ? { background: "var(--foreground)" } : {}}
         />
         {!isLast && <div className="w-px flex-1 bg-border mt-2" />}
       </div>
 
-      <div className={`surface surface-hover rounded-2xl p-6 flex-1 ${isLast ? "" : "mb-6"}`}>
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-3">
-          <div>
-            <h3 className="font-display font-semibold text-xl text-foreground">{item.company}</h3>
-            <p className="text-sm text-primary">{item.role}</p>
-          </div>
-          <div className="flex items-center gap-2 shrink-0">
-            {item.current && (
-              <span className="text-xs font-mono text-primary-foreground bg-primary px-2 py-0.5 rounded-full">
-                재직 중
-              </span>
-            )}
-            <span className="text-xs font-mono text-muted-foreground tracking-widest">
-              {item.period}
-            </span>
-          </div>
+      <div className={`flex-1 ${isLast ? "" : "pb-10"}`}>
+        <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 mb-2">
+          <h3 className="font-display font-semibold text-xl text-foreground">
+            {item.company}{" "}
+            <span className="font-sans font-normal text-base text-muted-foreground">— {item.role}</span>
+          </h3>
+          <span className="font-mono text-xs text-muted-foreground tracking-widest shrink-0">
+            {item.current && "재직 중 · "}
+            {item.period}
+          </span>
         </div>
 
-        <p className="text-sm text-muted-foreground leading-relaxed mb-4">
-          {item.description}
-        </p>
+        <p className="text-muted-foreground leading-relaxed mb-2 max-w-xl">{item.description}</p>
 
-        {item.techStack && (
-          <div className="flex flex-wrap gap-2">
-            {item.techStack.map((tech) => (
-              <Badge key={tech} variant="secondary" className="text-xs bg-white/5 text-foreground/70 rounded-full">
-                {tech}
-              </Badge>
-            ))}
-          </div>
-        )}
+        {item.techStack && <p className="text-sm text-muted-foreground">{item.techStack.join(" · ")}</p>}
       </div>
     </div>
   );
