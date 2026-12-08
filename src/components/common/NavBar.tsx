@@ -2,36 +2,30 @@
 
 import { useEffect, useState, MouseEvent } from "react";
 import Link from "next/link";
-import { usePathname, useRouter } from "next/navigation";
+import { usePathname } from "next/navigation";
+import { personal } from "@/data/personal";
 
-const SECTIONS = [
-  { id: "skills", label: "Skills" },
-  { id: "experience", label: "Experience" },
-  { id: "projects", label: "Work" },
-  { id: "education", label: "Education" },
-  { id: "contact", label: "Contact" },
-];
-
+/**
+ * Minimal editorial header — a wordmark and three text links sitting
+ * directly on the page (Paper background, no card/shadow/blur/fixed
+ * positioning), sharing Hero's exact horizontal padding and max-width so
+ * the two line up precisely at every breakpoint.
+ */
 export default function NavBar() {
   const pathname = usePathname();
-  const router = useRouter();
   const isHome = pathname === "/";
-  const [active, setActive] = useState("");
-  const [scrolled, setScrolled] = useState(false);
+  const isAbout = pathname.startsWith("/about");
+  const [workActive, setWorkActive] = useState(false);
 
   useEffect(() => {
     if (!isHome) return;
 
     const handleScroll = () => {
-      setScrolled(window.scrollY > 8);
-
+      const workEl = document.getElementById("work");
+      const afterEl = document.getElementById("playground");
+      if (!workEl) return;
       const line = window.scrollY + window.innerHeight * 0.35;
-      let current = "";
-      for (const { id } of SECTIONS) {
-        const el = document.getElementById(id);
-        if (el && el.offsetTop <= line) current = id;
-      }
-      setActive(current);
+      setWorkActive(workEl.offsetTop <= line && !(afterEl && afterEl.offsetTop <= line));
     };
 
     window.addEventListener("scroll", handleScroll, { passive: true });
@@ -39,69 +33,46 @@ export default function NavBar() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, [isHome]);
 
-  useEffect(() => {
-    if (!isHome) setScrolled(true);
-  }, [isHome]);
+  const workIsCurrent = isHome && workActive;
 
-  const handleNavClick = (e: MouseEvent<HTMLAnchorElement>, id: string) => {
+  const handleWorkClick = (e: MouseEvent<HTMLAnchorElement>) => {
     if (!isHome) return;
     e.preventDefault();
-    document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
+    document.getElementById("work")?.scrollIntoView({ behavior: "smooth" });
   };
 
   return (
-    <header
-      className={`fixed top-0 inset-x-0 z-50 transition-colors duration-300 ${
-        scrolled ? "surface-strong backdrop-blur-lg border-b" : "border-b border-transparent"
-      }`}
-    >
-      <nav className="max-w-6xl mx-auto w-full px-6 md:px-10 h-16 flex items-center justify-between">
+    <header className="bg-background">
+      <nav
+        aria-label="주요 메뉴"
+        className="max-w-300 mx-auto w-full px-6 md:px-10 lg:px-16 py-6 md:py-8 flex items-center justify-between"
+      >
         <Link
           href="/"
-          onClick={(e) => {
-            if (isHome) {
-              e.preventDefault();
-              window.scrollTo({ top: 0, behavior: "smooth" });
-            }
-          }}
-          className="flex items-center gap-2 shrink-0"
-          aria-label="홈으로"
+          className="font-display font-bold text-lg md:text-2xl tracking-[-0.04em] text-ink"
         >
-          <span className="w-6 h-6 rounded-md bg-primary/15 border border-primary/30 flex items-center justify-center">
-            <span className="w-2 h-2 rounded-full bg-primary" />
-          </span>
-          <span className="font-display font-semibold text-sm tracking-tight">Portfolio</span>
+          b-choung.
         </Link>
 
-        <div className="hidden md:flex items-center gap-1">
-          {SECTIONS.map(({ id, label }) => (
-            <Link
-              key={id}
-              href={isHome ? `#${id}` : `/#${id}`}
-              onClick={(e) => handleNavClick(e, id)}
-              className={`px-3.5 py-1.5 rounded-full text-sm transition-colors ${
-                active === id
-                  ? "bg-primary/15 text-primary"
-                  : "text-muted-foreground hover:text-foreground"
-              }`}
-            >
-              {label}
-            </Link>
-          ))}
+        <div className="flex items-center gap-4 md:gap-8 text-xs md:text-sm text-ink">
+          <Link
+            href={isHome ? "#work" : "/#work"}
+            onClick={handleWorkClick}
+            aria-current={workIsCurrent ? "page" : undefined}
+            className="nav-link"
+          >
+            Work
+          </Link>
+          <Link href="/about" aria-current={isAbout ? "page" : undefined} className="nav-link">
+            About
+          </Link>
+          <a href={personal.wobbleDoodleUrl} target="_blank" rel="noopener noreferrer" className="nav-link">
+            Notes{" "}
+            <span className="text-[0.8em]" aria-hidden="true">
+              ↗
+            </span>
+          </a>
         </div>
-
-        <button
-          onClick={() => {
-            if (isHome) {
-              document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" });
-            } else {
-              router.push("/#contact");
-            }
-          }}
-          className="inline-flex items-center rounded-full bg-primary text-primary-foreground text-sm font-medium px-4 py-1.5 hover:opacity-90 transition-opacity shrink-0"
-        >
-          Contact
-        </button>
       </nav>
     </header>
   );

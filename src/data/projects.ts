@@ -77,7 +77,7 @@ export const projects: Project[] = [
     description:
       "현재 보고 계신 이 웹사이트입니다. Next.js 기반으로 Claude AI를 활용해 개발했습니다.",
     longDescription:
-      "Dark Terminal 컨셉으로 디자인하고 개발한 포트폴리오입니다.",
+      "여러 차례 디자인을 갈아엎으며 운영 중인 포트폴리오입니다. 현재는 Playful Editorial 컨셉으로 구성되어 있습니다.",
     highlights: [
       "Next.js 15 App Router + React 19 기반 구축",
       "Tailwind CSS 4 + shadcn/ui로 디자인 시스템 구성",

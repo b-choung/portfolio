@@ -1,0 +1,50 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -12 174 234" fill="none">
+  <defs>
+    <pattern id="dot-grid" width="19" height="19" patternUnits="userSpaceOnUse">
+      <circle cx="0" cy="0" r="0.8" fill="#292722" opacity="0.14"></circle>
+    </pattern>
+  </defs>
+
+  <!-- Dot grid -->
+  <rect x="-5" y="-5" width="145" height="205" fill="url(#dot-grid)"></rect>
+
+  <!-- Lavender code sticker -->
+  <g id="code-sticker" transform="translate(65 62) rotate(9)">
+    <path d="M-39 -32 Q0 -44 37 -28
+         L40 29 Q5 42 -39 29Z" fill="#CDBBFA" stroke="#292722" stroke-width="1.5"></path>
+    <path d="M-17 -9 L-28 0 L-17 9
+         M17 -9 L28 0 L17 9
+         M6 -17 L-6 17" stroke="#292722" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+  </g>
+
+  <!-- Lime star -->
+  <g id="lime-star" transform="translate(112 124) rotate(-10)">
+    <path d="M0 -25 L7 -7 L25 0
+         L7 7 L0 25 L-7 7
+         L-25 0 L-7 -7Z" fill="#C8E8A4" stroke="#292722" stroke-width="1.4"></path>
+  </g>
+
+  <!-- Butter question sticker -->
+  <g id="question-sticker" transform="translate(37 147) rotate(-12)">
+    <path d="M-27 -18 Q2 -24 29 -18
+         L26 20 Q0 26 -28 18Z" fill="#F7E8A6" stroke="#292722" stroke-width="1.4"></path>
+    <text x="0" y="9" text-anchor="middle" font-family="monospace" font-size="25" fill="#292722">?</text>
+  </g>
+
+  <!-- Hand-drawn asterisk -->
+  <g id="asterisk" transform="translate(108 27)">
+    <path d="M-8 0 L8 0
+         M0 -8 L0 8
+         M-6 -6 L6 6
+         M6 -6 L-6 6" stroke="#292722" stroke-width="1.7" stroke-linecap="round"></path>
+  </g>
+
+  <!-- Hand-drawn arrow -->
+  <path d="M75 188 Q112 185 120 155
+       L113 161
+       M120 155 L125 165" stroke="#292722" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></path>
+
+  <!-- Annotation -->
+  <text x="23" y="201" font-family="Caveat, cursive" font-size="11" fill="#6E6A62">go on, play a little!</text>
+</svg>

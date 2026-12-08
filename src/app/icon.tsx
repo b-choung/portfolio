@@ -8,22 +8,21 @@ export default function Icon() {
     (
       <div
         style={{
-          background: "#26243a",
+          background: "#292722",
           width: "100%",
           height: "100%",
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
           borderRadius: "8px",
-          border: "1.5px solid #8b6bf040",
         }}
       >
         <div
           style={{
-            width: "10px",
-            height: "10px",
-            borderRadius: "9999px",
-            background: "#8b6bf0",
+            width: "11px",
+            height: "11px",
+            borderRadius: "40% 60% 55% 45%",
+            background: "#f7e8a6",
           }}
         />
       </div>

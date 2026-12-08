@@ -1,3 +1,4 @@
+@import "pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css";
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
@@ -7,9 +8,10 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-inter);
-  --font-display: var(--font-space-grotesk);
+  --font-sans: var(--font-inter), "Pretendard Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-space-grotesk), "Pretendard Variable", ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-jetbrains-mono);
+  --font-hand: var(--font-caveat), cursive;
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
@@ -46,55 +48,74 @@
   --radius-2xl: calc(var(--radius) * 1.8);
   --radius-3xl: calc(var(--radius) * 2.2);
   --radius-4xl: calc(var(--radius) * 2.6);
-  --color-brand-violet: var(--brand-violet);
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-butter: var(--butter);
+  --color-lavender: var(--lavender);
+  --color-lime: var(--lime);
+  --color-peach: var(--peach);
+  --color-line: var(--line);
+  --color-lavender-stroke: var(--lavender-stroke);
 }
 
 :root {
-  /* Deep navy base — not pure black */
-  --background: oklch(0.19 0.023 264);
-  --foreground: oklch(0.96 0.006 264);
+  /* Playful Editorial — warm paper, single light theme, no dark mode */
+  --paper: #f5f1e8;
+  --ink: #292722;
+  --butter: #f7e8a6;
+  --lavender: #cdbbfa;
+  --lime: #c8e8a4;
+  --peach: #f4b9b2;
+  --line: #d8d2c7;
+  /* Hero reference calls for a slightly deeper lavender for hand-drawn
+     strokes (vs. the lighter --lavender used as sticker fill) */
+  --lavender-stroke: #9b83cb;
 
-  --card: oklch(0.96 0.006 264 / 4%);
-  --card-foreground: oklch(0.96 0.006 264);
-  --popover: oklch(0.22 0.025 264);
-  --popover-foreground: oklch(0.96 0.006 264);
+  --background: var(--paper);
+  --foreground: var(--ink);
 
-  /* Signal violet — the single global accent (buttons, links, focus) */
-  --primary: oklch(0.64 0.19 280);
-  --primary-foreground: oklch(0.98 0.01 280);
+  --card: #fbf8f1;
+  --card-foreground: var(--ink);
+  --popover: #fbf8f1;
+  --popover-foreground: var(--ink);
 
-  --secondary: oklch(0.96 0.006 264 / 8%);
-  --secondary-foreground: oklch(0.96 0.006 264);
+  /* Primary = ink. There is no single "brand color" accent — pastels are
+     used sparingly per-section instead. See .accent-* below. */
+  --primary: var(--ink);
+  --primary-foreground: var(--paper);
 
-  --muted: oklch(1 0 0 / 5%);
-  --muted-foreground: oklch(0.68 0.015 264);
+  --secondary: var(--lavender);
+  --secondary-foreground: var(--ink);
 
-  --accent: oklch(0.64 0.19 280);
-  --accent-foreground: oklch(0.98 0.01 280);
+  --muted: #ebe6dc;
+  --muted-foreground: #6e6a62;
 
-  --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.96 0.006 264 / 10%);
-  --input: oklch(0.96 0.006 264 / 10%);
-  --ring: oklch(0.64 0.19 280);
+  --accent: var(--butter);
+  --accent-foreground: var(--ink);
 
-  --chart-1: oklch(0.64 0.19 280);
-  --chart-2: oklch(0.78 0.12 165);
-  --chart-3: oklch(0.78 0.13 55);
-  --chart-4: oklch(0.75 0.11 230);
-  --chart-5: oklch(0.75 0.13 10);
+  --destructive: #a63d40;
+  --destructive-foreground: #ffffff;
+
+  --border: var(--line);
+  --input: #b5aea2;
+  --ring: #7154a8;
+
+  --chart-1: var(--butter);
+  --chart-2: var(--lavender);
+  --chart-3: var(--lime);
+  --chart-4: var(--peach);
+  --chart-5: var(--ink);
 
   --radius: 0.75rem;
 
-  --sidebar: oklch(0.17 0.023 264);
-  --sidebar-foreground: oklch(0.96 0.006 264);
-  --sidebar-primary: oklch(0.64 0.19 280);
-  --sidebar-primary-foreground: oklch(0.98 0.01 280);
-  --sidebar-accent: oklch(0.96 0.006 264 / 8%);
-  --sidebar-accent-foreground: oklch(0.96 0.006 264);
-  --sidebar-border: oklch(0.96 0.006 264 / 10%);
-  --sidebar-ring: oklch(0.64 0.19 280);
-
-  --brand-violet: oklch(0.64 0.19 280);
+  --sidebar: var(--paper);
+  --sidebar-foreground: var(--ink);
+  --sidebar-primary: var(--ink);
+  --sidebar-primary-foreground: var(--paper);
+  --sidebar-accent: var(--muted);
+  --sidebar-accent-foreground: var(--ink);
+  --sidebar-border: var(--line);
+  --sidebar-ring: var(--ring);
 }
 
 @layer base {
@@ -115,87 +136,38 @@
 }
 
 @layer utilities {
-  /* Soft tone tokens — one per section, used for badges + glow blobs.
-     Keep this to a restrained pastel set: low-medium chroma, high lightness. */
-  .tone-violet {
-    --tone: oklch(0.64 0.19 280);
-    --tone-bg: oklch(0.64 0.19 280 / 14%);
-    --tone-border: oklch(0.64 0.19 280 / 30%);
-    --tone-glow: oklch(0.64 0.19 280 / 34%);
+  /* Accent tokens — one small pastel per purposeful use, never a full
+     section tint. Apply on an ancestor; .badge-pill / .surface-hover read
+     --accent-bg / --accent-border with a neutral fallback when absent. */
+  .accent-butter {
+    --accent-bg: var(--butter);
+    --accent-border: #e8d37a;
   }
-  .tone-mint {
-    --tone: oklch(0.78 0.12 165);
-    --tone-bg: oklch(0.78 0.12 165 / 14%);
-    --tone-border: oklch(0.78 0.12 165 / 30%);
-    --tone-glow: oklch(0.78 0.12 165 / 34%);
+  .accent-lavender {
+    --accent-bg: var(--lavender);
+    --accent-border: #b29ef0;
   }
-  .tone-peach {
-    --tone: oklch(0.78 0.13 55);
-    --tone-bg: oklch(0.78 0.13 55 / 14%);
-    --tone-border: oklch(0.78 0.13 55 / 30%);
-    --tone-glow: oklch(0.78 0.13 55 / 34%);
+  .accent-lime {
+    --accent-bg: var(--lime);
+    --accent-border: #a8d885;
   }
-  .tone-sky {
-    --tone: oklch(0.75 0.11 230);
-    --tone-bg: oklch(0.75 0.11 230 / 14%);
-    --tone-border: oklch(0.75 0.11 230 / 30%);
-    --tone-glow: oklch(0.75 0.11 230 / 34%);
-  }
-  .tone-rose {
-    --tone: oklch(0.75 0.13 10);
-    --tone-bg: oklch(0.75 0.13 10 / 14%);
-    --tone-border: oklch(0.75 0.13 10 / 30%);
-    --tone-glow: oklch(0.75 0.13 10 / 34%);
-  }
-  .tone-lavender {
-    --tone: oklch(0.75 0.12 300);
-    --tone-bg: oklch(0.75 0.12 300 / 14%);
-    --tone-border: oklch(0.75 0.12 300 / 30%);
-    --tone-glow: oklch(0.75 0.12 300 / 34%);
+  .accent-peach {
+    --accent-bg: var(--peach);
+    --accent-border: #e89a92;
   }
 
-  /* Pill badge, colored by whichever .tone-* class is on an ancestor/self */
+  /* Pill badge — neutral by default, tinted only inside an .accent-* scope */
   .badge-pill {
     display: inline-flex;
     align-items: center;
     gap: 0.4em;
-    color: var(--tone, var(--primary));
-    background: var(--tone-bg, oklch(0.64 0.19 280 / 14%));
-    border: 1px solid var(--tone-border, oklch(0.64 0.19 280 / 30%));
+    color: var(--ink);
+    background: var(--accent-bg, var(--muted));
+    border: 1px solid var(--accent-border, var(--border));
     border-radius: 9999px;
     padding: 0.35rem 0.85rem;
     font-size: 0.8125rem;
     font-weight: 500;
-  }
-
-  /* Soft blurred color blob, purely decorative background element */
-  .glow-blob {
-    position: absolute;
-    border-radius: 9999px;
-    background: radial-gradient(circle, var(--tone-glow, oklch(0.64 0.19 280 / 34%)), transparent 70%);
-    filter: blur(90px);
-    pointer-events: none;
-  }
-
-  /* Card surface — thin border, near-invisible tint, no blur */
-  .surface {
-    background: var(--card);
-    border: 1px solid var(--border);
-  }
-  .surface-strong {
-    background: oklch(0.96 0.006 264 / 6%);
-    border: 1px solid oklch(0.96 0.006 264 / 16%);
-  }
-  .surface-hover {
-    transition:
-      transform 0.25s cubic-bezier(0.16, 1, 0.3, 1),
-      border-color 0.25s,
-      box-shadow 0.25s;
-  }
-  .surface-hover:hover {
-    transform: translateY(-3px);
-    border-color: var(--tone, var(--primary));
-    box-shadow: 0 12px 30px -12px var(--tone-bg, oklch(0.64 0.19 280 / 20%));
   }
 
   .ink-underline {
@@ -212,63 +184,194 @@
     background: currentColor;
     transform: scaleX(0);
     transform-origin: left;
-    transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
   }
   .ink-underline:hover::after {
     transform: scaleX(1);
   }
 
+  /* Highlighter marker behind inline text — see HighlightText.tsx.
+     Sweeps in via background-size, toggled by .highlight-mark--visible. */
+  .highlight-mark {
+    position: relative;
+    display: inline;
+    padding: 0 0.1em;
+    background-image: linear-gradient(transparent 55%, var(--accent-bg, var(--butter)) 55%);
+    background-repeat: no-repeat;
+    background-size: 0% 100%;
+    transition: background-size 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .highlight-mark--visible {
+    background-size: 100% 100%;
+  }
+
+  /* Faint dot texture — Hero / decorative areas only, never full pages */
+  .dot-pattern {
+    background-image: radial-gradient(circle, var(--line) 1px, transparent 1px);
+    background-size: 22px 22px;
+  }
+
   .reveal {
     opacity: 0;
-    transform: translateY(24px);
+    transform: translateY(14px);
     transition:
-      opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1),
-      transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+      opacity 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+      transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
   }
   .reveal-visible {
     opacity: 1;
     transform: translateY(0);
   }
 
-  /* Magazine-style custom cursor, desktop pointer:fine only (see CustomCursor.tsx) */
-  .cursor-dot {
-    position: fixed;
-    top: 0;
+  /* Hero Playground stickers — real interactive targets, not decoration */
+  .sticker-interactive {
+    cursor: pointer;
+    outline: none;
+  }
+  .sticker-interactive:focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 4px;
+    border-radius: 4px;
+  }
+
+  /* NavBar links — plain text by default; a hand-drawn lavender underline
+     draws in on hover and stays on the current page's link. Kept separate
+     from .ink-underline (straight line, currentColor) used elsewhere. */
+  .nav-link {
+    position: relative;
+    padding-bottom: 2px;
+  }
+  .nav-link::after {
+    content: "";
+    position: absolute;
     left: 0;
-    width: 12px;
-    height: 12px;
-    margin-left: -6px;
-    margin-top: -6px;
-    border-radius: 9999px;
-    border: 1.5px solid var(--primary);
-    pointer-events: none;
-    z-index: 9999;
-    mix-blend-mode: difference;
-    transition:
-      width 0.25s cubic-bezier(0.16, 1, 0.3, 1),
-      height 0.25s cubic-bezier(0.16, 1, 0.3, 1),
-      margin 0.25s cubic-bezier(0.16, 1, 0.3, 1),
-      background-color 0.25s;
+    right: 0;
+    bottom: -2px;
+    height: 6px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 10'%3E%3Cpath d='M2 6 Q25 1 50 5 T98 4' stroke='%239B83CB' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
   }
-  .cursor-dot--active {
-    width: 32px;
-    height: 32px;
-    margin-left: -16px;
-    margin-top: -16px;
-    background: var(--primary);
-    border-color: transparent;
+  .nav-link:hover::after,
+  .nav-link[aria-current="page"]::after {
+    transform: scaleX(1);
   }
-  html.custom-cursor,
-  html.custom-cursor * {
-    cursor: none !important;
+  /* Accessibility focus ring is deliberately distinct from the decorative
+     hover/active underline above, not a reuse of it. */
+  .nav-link:focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 4px;
+    border-radius: 2px;
+  }
+
+  /* Curiosity board stickers — see CuriosityBoard.tsx / CuriositySticker.tsx.
+     Both resting and hover transforms live here (not inline): an inline
+     style="transform:..." would out-specificity a class :hover rule and the
+     hover state would never visibly apply. Named per sticker since each has
+     a different resting angle. */
+  .curiosity-sticker-shape {
+    transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .sticker-hover-ai-products {
+    transform: rotate(-5deg);
+  }
+  .sticker-hover-ai-products:hover {
+    transform: rotate(-1deg) scale(1.03);
+  }
+  .sticker-hover-creative-coding {
+    transform: rotate(6deg);
+  }
+  .sticker-hover-creative-coding:hover {
+    transform: rotate(10deg) scale(1.03);
+  }
+  .sticker-hover-developer-experience {
+    transform: rotate(3deg);
+  }
+  .sticker-hover-developer-experience:hover {
+    transform: rotate(7deg) scale(1.03);
+  }
+  .sticker-hover-llm-automation {
+    transform: rotate(-7deg);
+  }
+  .sticker-hover-llm-automation:hover {
+    transform: rotate(-3deg) scale(1.03);
+  }
+}
+
+@keyframes sticker-kick-code {
+  0% {
+    transform: rotate(9deg) scale(1);
+  }
+  35% {
+    transform: rotate(-15deg) scale(1.1);
+  }
+  65% {
+    transform: rotate(13deg) scale(0.95);
+  }
+  100% {
+    transform: rotate(9deg) scale(1);
+  }
+}
+@keyframes sticker-kick-star {
+  0% {
+    transform: rotate(-10deg) scale(1);
+  }
+  35% {
+    transform: rotate(16deg) scale(1.12);
+  }
+  65% {
+    transform: rotate(-14deg) scale(0.94);
+  }
+  100% {
+    transform: rotate(-10deg) scale(1);
+  }
+}
+@keyframes sticker-kick-question {
+  0% {
+    transform: rotate(-12deg);
+  }
+  35% {
+    transform: rotate(10deg);
+  }
+  65% {
+    transform: rotate(-18deg);
+  }
+  100% {
+    transform: rotate(-12deg);
+  }
+}
+@keyframes sticker-wiggle-question {
+  0%,
+  100% {
+    transform: rotate(-12deg);
+  }
+  25% {
+    transform: rotate(-19deg);
+  }
+  75% {
+    transform: rotate(-5deg);
+  }
+}
+@keyframes sticker-spin-asterisk {
+  0% {
+    transform: rotate(0deg);
+  }
+  60% {
+    transform: rotate(25deg);
+  }
+  100% {
+    transform: rotate(0deg);
   }
 }
 
 /* View Transitions — project card -> detail page (see ViewTransitionLink, BackButton) */
 ::view-transition-old(root),
 ::view-transition-new(root) {
-  animation-duration: 0.4s;
-  animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  animation-duration: 0.35s;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -282,7 +385,22 @@
     transform: none;
     transition: none;
   }
-  .cursor-dot {
-    display: none;
+  .highlight-mark {
+    transition: none;
+    background-size: 100% 100%;
+  }
+  .doodle-stroke {
+    transition: none !important;
+    stroke-dashoffset: 0 !important;
+  }
+  .sticker-interactive {
+    animation: none !important;
+    transition: none !important;
+  }
+  .nav-link::after {
+    transition: none !important;
+  }
+  .curiosity-sticker-shape {
+    transition: none !important;
   }
 }

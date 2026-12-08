@@ -1,56 +1,41 @@
 import HeroSection from "@/components/home/hero/HeroSection";
-import SkillsSection from "@/components/home/skills/SkillsSection";
-import ExperienceSection from "@/components/home/experience/ExperienceSection";
-import ProjectList from "@/components/projects/ProjectList";
-import SectionWrapper from "@/components/common/SectionWrapper";
-import SectionHeader from "@/components/common/SectionHeader";
-import EducationSection from "@/components/home/education/EducationSection";
+import SelectedWorkSection from "@/components/home/work/SelectedWorkSection";
+import PlaygroundSection from "@/components/home/playground/PlaygroundSection";
+import AboutPreviewSection from "@/components/home/about-preview/AboutPreviewSection";
+import NotesSection from "@/components/home/notes/NotesSection";
 import ContactSection from "@/components/home/contact/ContactSection";
 import Reveal from "@/components/common/Reveal";
-import { skillCategories } from "@/data/skills";
-import { experiences } from "@/data/experience";
 import { projects } from "@/data/projects";
-import { educations } from "@/data/education";
 
 export default function Home() {
+  const companyProjects = projects.filter((p) => p.category === "company");
+  const personalProjects = projects.filter((p) => p.category === "personal");
+
   return (
     <main className="flex-1">
       <div id="hero">
         <HeroSection />
       </div>
 
-      <div id="skills">
+      <div id="work">
         <Reveal>
-          <SkillsSection skillCategories={skillCategories} />
+          <SelectedWorkSection projects={companyProjects} />
         </Reveal>
       </div>
 
-      <div id="experience">
+      <div id="playground">
         <Reveal>
-          <ExperienceSection experiences={experiences} />
+          <PlaygroundSection projects={personalProjects} />
         </Reveal>
       </div>
 
-      <div id="projects">
-        <Reveal>
-          <SectionWrapper tone="sky">
-            <SectionHeader
-              index="04"
-              label="Work"
-              title="프로젝트"
-              description="회사와 개인으로 진행한 프로젝트들을 소개합니다."
-              tone="sky"
-            />
-            <ProjectList projects={projects} />
-          </SectionWrapper>
-        </Reveal>
-      </div>
+      <Reveal>
+        <AboutPreviewSection />
+      </Reveal>
 
-      <div id="education">
-        <Reveal>
-          <EducationSection educations={educations} />
-        </Reveal>
-      </div>
+      <Reveal>
+        <NotesSection />
+      </Reveal>
 
       <div id="contact">
         <Reveal>

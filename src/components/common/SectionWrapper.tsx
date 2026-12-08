@@ -1,23 +1,31 @@
-import GlowBlob from "@/components/common/GlowBlob";
-
-type Tone = "violet" | "mint" | "peach" | "sky" | "rose" | "lavender";
+type Accent = "butter" | "lavender" | "lime" | "peach";
 
 interface SectionWrapperProps {
   children: React.ReactNode;
   className?: string;
-  tone?: Tone;
+  /** Use sparingly — most sections stay neutral paper. */
+  accent?: Accent;
+  /** Vertical rhythm varies with content weight instead of one fixed value. */
+  spacing?: "default" | "tight" | "loose";
 }
+
+const SPACING = {
+  default: "py-24 md:py-32",
+  tight: "py-16 md:py-20",
+  /** Desktop 96–120 / tablet 72–96 / mobile 56–72 — the About "resume" group. */
+  loose: "py-14 md:py-20 lg:py-28",
+};
 
 export default function SectionWrapper({
   children,
   className = "",
-  tone,
+  accent,
+  spacing = "default",
 }: SectionWrapperProps) {
   return (
-    <section className={`relative overflow-hidden ${tone ? `tone-${tone}` : ""}`}>
-      {tone && <GlowBlob tone={tone} className="-top-32 -right-32 opacity-70" />}
+    <section className={`relative ${accent ? `accent-${accent}` : ""}`}>
       <div
-        className={`relative px-6 md:pr-20 max-w-6xl mx-auto w-full min-h-[50dvh] py-20 ${className}`}
+        className={`relative px-6 md:px-10 lg:px-16 max-w-300 mx-auto w-full ${SPACING[spacing]} ${className}`}
       >
         {children}
       </div>
