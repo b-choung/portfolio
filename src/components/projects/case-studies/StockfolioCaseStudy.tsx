@@ -6,7 +6,6 @@ import ProjectFigure from "../ProjectFigure";
 import ProjectSection from "../ProjectSection";
 import ProjectDiagram from "../ProjectDiagram";
 import ProjectTakeaway from "../ProjectTakeaway";
-import ProjectNavigation from "../ProjectNavigation";
 import ProjectClosing from "../ProjectClosing";
 
 const ACCENT = "peach";
@@ -71,7 +70,6 @@ export default function StockfolioCaseStudy({ project }: { project: Project }) {
       </div>
 
       <div className="max-w-200 mx-auto">
-        <ProjectNavigation nextLabel="REGROOVE." nextHref="/projects/regroove" />
         <ProjectClosing />
       </div>
     </main>

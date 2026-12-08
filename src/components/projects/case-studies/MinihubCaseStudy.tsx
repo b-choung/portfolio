@@ -8,7 +8,6 @@ import ProjectSection from "../ProjectSection";
 import ProjectGallery from "../ProjectGallery";
 import ProjectDiagram from "../ProjectDiagram";
 import ProjectTakeaway from "../ProjectTakeaway";
-import ProjectNavigation from "../ProjectNavigation";
 import ProjectClosing from "../ProjectClosing";
 
 const ACCENT = "butter";
@@ -83,7 +82,6 @@ export default function MinihubCaseStudy({ project }: { project: Project }) {
       </div>
 
       <div className="max-w-200 mx-auto">
-        <ProjectNavigation nextLabel="AUTO FILL." nextHref="/projects/googleform-autofill" />
         <ProjectClosing />
       </div>
     </main>

@@ -267,16 +267,6 @@
     border-radius: 2px;
   }
 
-  /* Project detail "UP NEXT" arrow — a light shift on hover, not a repeated
-     floating animation. See ProjectNavigation.tsx. */
-  .proj-next-arrow {
-    display: inline-block;
-    transition: transform 0.2s ease-out;
-  }
-  .group:hover .proj-next-arrow {
-    transform: translateX(4px);
-  }
-
   /* Curiosity board stickers — see CuriosityBoard.tsx / CuriositySticker.tsx.
      Both resting and hover transforms live here (not inline): an inline
      style="transform:..." would out-specificity a class :hover rule and the
@@ -411,9 +401,6 @@
     transition: none !important;
   }
   .curiosity-sticker-shape {
-    transition: none !important;
-  }
-  .proj-next-arrow {
     transition: none !important;
   }
 }
