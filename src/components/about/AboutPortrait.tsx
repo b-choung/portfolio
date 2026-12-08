@@ -14,7 +14,7 @@ export default function AboutPortrait() {
         <div className="relative w-56 h-56 md:w-64 md:h-64 overflow-hidden">
           <Image
             src="/images/bchoung.jpg"
-            alt="정빛열음"
+            alt="a portrait of the author"
             fill
             sizes="(min-width: 768px) 256px, 224px"
             className="object-cover"
