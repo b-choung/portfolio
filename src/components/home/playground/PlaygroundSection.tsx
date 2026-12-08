@@ -4,7 +4,11 @@ import Eyebrow from "@/components/common/Eyebrow";
 import HighlightText from "@/components/common/HighlightText";
 import ProjectCard from "@/components/projects/ProjectCard";
 
-export default function PlaygroundSection({ projects }: { projects: Project[] }) {
+export default function PlaygroundSection({
+  projects,
+}: {
+  projects: Project[];
+}) {
   return (
     <SectionWrapper accent="lime">
       {/* Highlight heading — one phrase carries the whimsy, not a decorative badge */}
@@ -14,7 +18,8 @@ export default function PlaygroundSection({ projects }: { projects: Project[] })
           Small ideas. <HighlightText>Big curiosity.</HighlightText>
         </h2>
         <p className="text-muted-foreground text-base mt-4 max-w-md">
-          Personal projects, AI experiments, and things made out of curiosity.
+          A collection of side projects, playful experiments, and what-ifs
+          turned into reality.
         </p>
       </div>
 

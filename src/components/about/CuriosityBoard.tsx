@@ -59,11 +59,23 @@ export default function CuriosityBoard() {
     <div className="w-full max-w-170">
       <svg viewBox="0 0 320 220" className="w-full h-auto">
         <defs>
-          <pattern id="curiosity-dots" x="8" y="5" width="19" height="19" patternUnits="userSpaceOnUse">
+          <pattern
+            id="curiosity-dots"
+            x="8"
+            y="5"
+            width="19"
+            height="19"
+            patternUnits="userSpaceOnUse"
+          >
             <circle cx="0" cy="0" r={0.7} fill="var(--ink)" opacity={0.13} />
           </pattern>
         </defs>
-        <rect width={320} height={220} fill="url(#curiosity-dots)" aria-hidden="true" />
+        <rect
+          width={320}
+          height={220}
+          fill="url(#curiosity-dots)"
+          aria-hidden="true"
+        />
 
         {STICKERS.map((s) => (
           <CuriositySticker
@@ -95,9 +107,20 @@ export default function CuriosityBoard() {
           aria-hidden="true"
         />
 
-        <foreignObject x={88} y={186} width={190} height={28} style={{ pointerEvents: "none" }}>
+        <foreignObject
+          x={88}
+          y={186}
+          width={190}
+          height={28}
+          style={{ pointerEvents: "none" }}
+        >
           <p
-            style={{ margin: 0, fontFamily: "var(--font-hand)", fontSize: "13px", color: "var(--muted-foreground)" }}
+            style={{
+              margin: 0,
+              fontFamily: "var(--font-hand)",
+              fontSize: "13px",
+              color: "var(--muted-foreground)",
+            }}
           >
             always something new to learn...
           </p>

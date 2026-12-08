@@ -3,6 +3,7 @@ export type ProjectCategory = "company" | "personal";
 export interface Project {
   id: string;
   title: string;
+  intro?: string[];
   description: string;
   longDescription?: string;
   highlights?: string[];
@@ -10,6 +11,7 @@ export interface Project {
   techStack: string[];
   githubUrl?: string;
   deployUrl?: string;
+  keywords: string[];
   period: string;
   images?: string[];
 }

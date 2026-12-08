@@ -5,9 +5,8 @@ export interface Experience {
   company: string;
   role: string;
   period: string;
-  /** Already true of `role` ("선임"/"사원" vs "인턴") — labeled, not invented. */
-  employmentType: EmploymentType;
+  employmentType: "full-time" | "internship";
   current?: boolean;
   description: string;
-  techStack?: string[];
+  did: string[];
 }

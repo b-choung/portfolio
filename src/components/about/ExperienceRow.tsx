@@ -10,7 +10,13 @@ const EMPLOYMENT_LABEL: Record<Experience["employmentType"], string> = {
  * stacked on mobile. No card, no dot-and-line timeline; the thin divider
  * between rows is the only structural device.
  */
-export default function ExperienceRow({ item, isLast }: { item: Experience; isLast: boolean }) {
+export default function ExperienceRow({
+  item,
+  isLast,
+}: {
+  item: Experience;
+  isLast: boolean;
+}) {
   return (
     <div
       className={`grid grid-cols-1 sm:grid-cols-[minmax(0,28%)_1fr] gap-3 sm:gap-8 py-8 ${
@@ -33,10 +39,24 @@ export default function ExperienceRow({ item, isLast }: { item: Experience; isLa
 
       <div>
         <h3 className="font-display font-semibold text-xl text-ink mb-1">
-          {item.role} <span className="font-sans font-normal text-base text-muted-foreground">— {item.company}</span>
+          {item.role}
         </h3>
-        <p className="text-muted-foreground leading-relaxed mb-2 max-w-xl">{item.description}</p>
-        {item.techStack && <p className="text-sm text-muted-foreground">{item.techStack.join(" · ")}</p>}
+        <p className="pb-4 font-sans font-semibold text-base text-muted-foreground">
+          {item.company}
+        </p>
+        <p className="text-muted-foreground leading-relaxed mb-2 max-w-full">
+          {item.description}
+        </p>
+        <ul>
+          {item.did.map((didItem, i) => (
+            <li
+              key={i}
+              className="text-muted-foreground text-sm leading-relaxed mb-1"
+            >
+              · {didItem}
+            </li>
+          ))}
+        </ul>
       </div>
     </div>
   );
