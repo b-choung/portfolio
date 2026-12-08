@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import AboutHero from "@/components/about/AboutHero";
 import ThingsAboutMeSection from "@/components/about/ThingsAboutMeSection";
+import HowIWorkSection from "@/components/about/HowIWorkSection";
 import NoteToMyselfSection from "@/components/about/NoteToMyselfSection";
 import AboutExperience from "@/components/about/AboutExperience";
 import AboutToolbox from "@/components/about/AboutToolbox";
@@ -25,6 +26,10 @@ export default function AboutPage() {
 
       <Reveal>
         <ThingsAboutMeSection />
+      </Reveal>
+
+      <Reveal>
+        <HowIWorkSection />
       </Reveal>
 
       <NoteToMyselfSection />
