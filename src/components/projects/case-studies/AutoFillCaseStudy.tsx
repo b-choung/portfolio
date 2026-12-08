@@ -5,9 +5,11 @@ import ProjectMetadata from "../ProjectMetadata";
 import ProjectLinks from "../ProjectLinks";
 import ProjectFigure from "../ProjectFigure";
 import ProjectSection from "../ProjectSection";
-import ProjectDiagram from "../ProjectDiagram";
+import ProjectBodyText from "../ProjectBodyText";
 import ProjectTakeaway from "../ProjectTakeaway";
 import ProjectClosing from "../ProjectClosing";
+import Image from "next/image";
+import { personal } from "@/data/personal";
 
 const ACCENT = "lime";
 
@@ -36,7 +38,10 @@ export default function AutoFillCaseStudy({ project }: { project: Project }) {
             ]}
           />
 
-          <ProjectLinks deployUrl={project.deployUrl} githubUrl={project.githubUrl} />
+          <ProjectLinks
+            deployUrl={project.deployUrl}
+            githubUrl={project.githubUrl}
+          />
 
           <ProjectFigure
             accent={ACCENT}
@@ -48,22 +53,75 @@ export default function AutoFillCaseStudy({ project }: { project: Project }) {
             className="mb-16 md:mb-20"
           />
 
-          <ProjectSection eyebrow="The Little Problem" heading="Why do the same thing twice?">
-            <p className="text-ink leading-relaxed max-w-prose">
-              엑셀로 정리한 데이터를 Google Form에 한 줄씩 옮겨 적는 반복 작업을 줄이고 싶어서 만든
-              작은 자동화 도구입니다.
-            </p>
+          <ProjectSection
+            eyebrow="The Little Problem"
+            heading="Why do the same thing twice?"
+          >
+            <ProjectBodyText lead="이미 입력한 데이터를 다시 입력해야 한다면?">
+              매일 약 3시간을 엑셀에 정리된 데이터를 Google Form에 옮겨 적는
+              일에 사용하는 친구가 있었습니다. 이미 존재하는 정보를 반복해서
+              입력하는 과정이 꼭 필요한 일인지 의문이 들었습니다. 조금의 코드로
+              누군가의 하루를 가볍게 만들 수 있지 않을까 하는 생각에서 시작한
+              작은 자동화 프로젝트입니다.
+            </ProjectBodyText>
           </ProjectSection>
 
           <ProjectSection eyebrow="How It Works" heading="Three little steps.">
-            <p className="text-ink leading-relaxed max-w-prose mb-8">
-              엑셀 파일을 업로드하면 Google Form의 구조를 분석해 각 필드에 맞는 데이터를 매칭하고,
-              자동으로 입력을 생성합니다.
-            </p>
-            <ProjectDiagram accent={ACCENT} steps={["Upload", "Map", "Generate"]} />
+            <ProjectBodyText lead="복잡한 과정은 코드에, 간단한 조작은 사용자에게.">
+              엑셀 파일을 업로드하면 데이터를 파싱하고, Google Form의 구조를
+              분석해 각 입력 필드에 적합한 데이터를 매칭하도록 구현했습니다.
+              매칭된 데이터를 기반으로 자동 입력을 생성해 반복적인 수작업을
+              줄였습니다. 개발 지식이 없는 사용자도 쉽게 사용할 수 있도록 파일
+              업로드부터 자동 입력까지의 과정을 간결한 인터페이스로
+              구성했습니다.
+            </ProjectBodyText>
+            <Image
+              src="/images/visualizations/autofill-1.svg"
+              alt="엑셀 파일을 업로드하면 데이터를 파싱하고, Google Form의 구조를 분석해 각 입력 필드에 적합한 데이터를 매칭하도록 구현한 화면 다이어그램"
+              width={340}
+              height={225}
+              className="w-full max-w-100 h-auto"
+            />
           </ProjectSection>
 
-          <ProjectTakeaway accent={ACCENT} description="Automate the boring bits." />
+          <ProjectSection
+            eyebrow="The Design Decision"
+            heading="Just enough automation."
+          >
+            <ProjectBodyText lead="자동화할 수 있다고 해서 모든 것을 자동화해야 하는 것은 아니니까.">
+              이 도구를 만드는 과정에서 얼마나 많은 기능을 자동화할 수
+              있는지보다, 실제 사용자에게 어떤 자동화가 필요한지를 고민했습니다.
+              반복적인 데이터 처리와 입력은 코드에 맡기되, 사용자가 작업의
+              흐름을 이해하고 직접 제어할 수 있는 경험을 중요하게 생각했습니다.
+              기술적으로 더 복잡한 도구를 만드는 것보다 사용자의 기존 업무
+              방식에 자연스럽게 녹아드는 도구를 만드는 데 집중했습니다.
+            </ProjectBodyText>
+          </ProjectSection>
+
+          <ProjectTakeaway accent={ACCENT}>
+            거창한 아이디어나 새로운 기술이 없어도 의미 있는 무언가를 만들 수
+            있다는 것을 발견한 프로젝트입니다.
+            <br />
+            <br />
+            개발자에게는 비교적 간단한 코드가 다른 사람에게는 매일 반복하던
+            번거로운 일을 덜어주는 도구가 될 수 있습니다.
+            <br />
+            기술의 가치는 얼마나 복잡한 것을 구현했는지가 아니라, 그것이
+            누군가의 일상을 얼마나 나아지게 만드는지에 있을지도 모릅니다.
+            <br />
+            앞으로도 주변의 작은 불편함을 그냥 지나치지 않는 개발자이고
+            싶습니다.
+            <br />
+            <br />
+            <a
+              href={`${personal.wobbleDoodleUrl}/blog/less-automation`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 font-semibold hover:text-foreground transition-colors"
+            >
+              (POST) 자동화를 덜 했다: 비개발자 친구를 위한 구글폼 도구
+            </a>
+          </ProjectTakeaway>
         </div>
       </div>
 
