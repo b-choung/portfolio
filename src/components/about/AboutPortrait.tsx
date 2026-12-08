@@ -13,7 +13,7 @@ export default function AboutPortrait() {
       <div className="bg-white p-3 pb-9 border border-line shadow-sm">
         <div className="relative w-56 h-56 md:w-64 md:h-64 overflow-hidden">
           <Image
-            src="/images/bchoung.jpg"
+            src="/images/about/bchoung.jpg"
             alt="a portrait of the author"
             fill
             sizes="(min-width: 768px) 256px, 224px"
