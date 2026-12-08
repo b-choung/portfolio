@@ -3,7 +3,11 @@ import SectionWrapper from "@/components/common/SectionWrapper";
 import Eyebrow from "@/components/common/Eyebrow";
 import ProjectRow from "@/components/projects/ProjectRow";
 
-export default function SelectedWorkSection({ projects }: { projects: Project[] }) {
+export default function SelectedWorkSection({
+  projects,
+}: {
+  projects: Project[];
+}) {
   return (
     <SectionWrapper accent="lavender">
       {/* Editorial split heading — title left, description right */}
@@ -11,17 +15,21 @@ export default function SelectedWorkSection({ projects }: { projects: Project[] 
         <div>
           <Eyebrow className="mb-3">Selected Work</Eyebrow>
           <h2 className="font-display font-semibold text-4xl md:text-5xl tracking-tight text-foreground">
-            Things I&apos;ve made.
+            Things I&apos;ve built.
           </h2>
         </div>
         <p className="text-muted-foreground text-base max-w-sm md:text-right">
-          From real-world products to little experiments.
+          A collection of products I&apos;ve helped bring to life.
         </p>
       </div>
 
       <div>
         {projects.map((project, i) => (
-          <ProjectRow key={project.id} project={project} isLast={i === projects.length - 1} />
+          <ProjectRow
+            key={project.id}
+            project={project}
+            isLast={i === projects.length - 1}
+          />
         ))}
       </div>
     </SectionWrapper>

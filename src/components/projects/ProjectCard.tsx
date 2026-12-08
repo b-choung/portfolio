@@ -12,11 +12,17 @@ interface ProjectCardProps {
  * never a fabricated placeholder image. */
 export default function ProjectCard({ project, index }: ProjectCardProps) {
   const cover = project.images?.[0];
-  const tilt = index % 2 === 0 ? "group-hover:-rotate-1" : "group-hover:rotate-1";
+  const tilt =
+    index % 2 === 0 ? "group-hover:-rotate-1" : "group-hover:rotate-1";
 
   return (
-    <ViewTransitionLink href={`/projects/${project.id}`} className="group block">
-      <div className={`relative aspect-4/3 overflow-hidden rounded-xl mb-4 transition-transform duration-300 ${tilt}`}>
+    <ViewTransitionLink
+      href={`/projects/${project.id}`}
+      className="group block"
+    >
+      <div
+        className={`relative aspect-4/3 overflow-hidden rounded-xl mb-4 transition-transform duration-300 ${tilt}`}
+      >
         {cover ? (
           <Image
             src={cover}
@@ -38,13 +44,29 @@ export default function ProjectCard({ project, index }: ProjectCardProps) {
       </span>
       <h3
         className="font-display font-semibold text-lg text-foreground"
-        style={{ viewTransitionName: `project-title-${project.id}` } as React.CSSProperties}
+        style={
+          {
+            viewTransitionName: `project-title-${project.id}`,
+          } as React.CSSProperties
+        }
       >
         {project.title}
       </h3>
-      <p className="text-sm text-muted-foreground leading-relaxed mt-1 mb-2">{project.description}</p>
-      <p className="text-xs font-mono text-muted-foreground tracking-wide">
-        {project.techStack.join(" · ")}
+      <p className="text-sm text-muted-foreground font-semibold leading-relaxed mt-1 mb-2">
+        {project.description}
+      </p>
+      <p className="mb-4 text-xs text-muted-foreground">
+        {project.longDescription}
+      </p>
+      <p className="flex gap-2 flex-wrap text-xs font-mono text-muted-foreground tracking-wide">
+        {project.keywords.map((keyword, index) => (
+          <span
+            key={index}
+            className="bg-muted text-muted-foreground px-2 py-1 rounded-md font-medium"
+          >
+            {keyword}
+          </span>
+        ))}
       </p>
     </ViewTransitionLink>
   );
