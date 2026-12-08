@@ -19,8 +19,15 @@ const IMAGE_SIZE: Record<string, { width: number; height: number }> = {
  * studies (no bespoke sections/diagrams/takeaway — those would need a real
  * retrospective quote this phase doesn't have for these projects).
  */
-export default function GenericProjectDetail({ project, accent }: { project: Project; accent: Accent }) {
-  const typeLabel = project.category === "company" ? "PROFESSIONAL PROJECT" : "THE LITTLE LAB";
+export default function GenericProjectDetail({
+  project,
+  accent,
+}: {
+  project: Project;
+  accent: Accent;
+}) {
+  const typeLabel =
+    project.category === "company" ? "PROFESSIONAL PROJECT" : "THE LITTLE LAB";
   const image = project.images?.[0];
   const imageSize = image ? IMAGE_SIZE[image] : undefined;
 
@@ -39,17 +46,27 @@ export default function GenericProjectDetail({ project, accent }: { project: Pro
 
           <ProjectMetadata
             items={[
-              { label: "Role / Type", value: `Frontend / ${project.category === "company" ? "Professional" : "Personal"}` },
+              {
+                label: "Role / Type",
+                value: `Frontend / ${project.category === "company" ? "Professional" : "Personal"}`,
+              },
               { label: "Period", value: project.period },
               { label: "Stack", value: project.techStack.join(" · ") },
             ]}
           />
 
-          <ProjectLinks deployUrl={project.deployUrl} githubUrl={project.githubUrl} />
+          <ProjectLinks
+            deployUrl={project.deployUrl}
+            githubUrl={project.githubUrl}
+          />
 
           <ProjectFigure
             accent={accent}
-            caption={image ? "Fig. 01" : "Fig. 01 — 공개된 스크린샷이 없어 포인트 컬러로 대체했습니다."}
+            caption={
+              image
+                ? "Fig. 01"
+                : "Fig. 01 — 공개된 스크린샷이 없어 포인트 컬러로 대체했습니다."
+            }
             src={image}
             alt={image ? project.title : undefined}
             width={imageSize?.width}

@@ -142,6 +142,7 @@ export const projects: Project[] = [
       "Chart.js",
     ],
     period: "2022.02 – 2024.09",
+    images: ["/images/projects/tlona-doodle.png"],
   },
   {
     id: "alice-admin",
@@ -167,6 +168,7 @@ export const projects: Project[] = [
       "React Table",
     ],
     period: "2021.11 – 2022.02",
+    images: ["/images/projects/alice-doodle.png"],
   },
   {
     id: "stockfolio",
@@ -183,6 +185,7 @@ export const projects: Project[] = [
     category: "company",
     techStack: ["React", "JavaScript", "MobX", "styled-components"],
     period: "2021.08 – 2021.09",
+    images: ["/images/projects/stockfolio-doodle.png"],
   },
   {
     id: "22percent",
