@@ -73,8 +73,6 @@ export default function RegrooveCaseStudy({ project }: { project: Project }) {
           </ProjectSection>
 
           <ProjectTakeaway
-            eyebrow="Experiment Notes"
-            statement="AI is a tool, not the whole answer."
             accent="butter"
             description="Claude AI와 함께 콘텐츠 작성과 코드 리뷰를 진행했지만, 폴백 체인을 설계하고 다듬는 건 결국 직접 판단해야 하는 부분이었습니다."
           />

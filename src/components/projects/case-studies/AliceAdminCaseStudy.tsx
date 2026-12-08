@@ -71,7 +71,7 @@ export default function AliceAdminCaseStudy({ project }: { project: Project }) {
             />
           </ProjectSection>
 
-          <ProjectTakeaway eyebrow="A Little Takeaway" statement="Clarity is a feature." accent={ACCENT} />
+          <ProjectTakeaway accent={ACCENT} description="Clarity is a feature." />
         </div>
       </div>
 

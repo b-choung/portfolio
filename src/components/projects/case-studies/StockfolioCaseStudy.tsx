@@ -65,7 +65,7 @@ export default function StockfolioCaseStudy({ project }: { project: Project }) {
             </ul>
           </ProjectSection>
 
-          <ProjectTakeaway eyebrow="A Little Takeaway" statement="Small details matter." accent={ACCENT} />
+          <ProjectTakeaway accent={ACCENT} description="Small details matter." />
         </div>
       </div>
 

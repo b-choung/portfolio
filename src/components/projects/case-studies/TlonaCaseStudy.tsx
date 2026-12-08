@@ -80,8 +80,6 @@ export default function TlonaCaseStudy({ project }: { project: Project }) {
           </ProjectSection>
 
           <ProjectTakeaway
-            eyebrow="A Little Takeaway"
-            statement="Good code is built to grow."
             accent={ACCENT}
             description="1명이 짠 구조 위에서 4명이 계속 일할 수 있어야 좋은 코드라고 생각합니다."
           />

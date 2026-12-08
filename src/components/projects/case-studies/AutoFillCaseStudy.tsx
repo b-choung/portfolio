@@ -63,7 +63,7 @@ export default function AutoFillCaseStudy({ project }: { project: Project }) {
             <ProjectDiagram accent={ACCENT} steps={["Upload", "Map", "Generate"]} />
           </ProjectSection>
 
-          <ProjectTakeaway eyebrow="Experiment Notes" statement="Automate the boring bits." accent={ACCENT} />
+          <ProjectTakeaway accent={ACCENT} description="Automate the boring bits." />
         </div>
       </div>
 

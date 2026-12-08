@@ -77,7 +77,7 @@ export default function MinihubCaseStudy({ project }: { project: Project }) {
             <ProjectDiagram accent={ACCENT} steps={["App Registry", "App A", "App B", "App C"]} />
           </ProjectSection>
 
-          <ProjectTakeaway eyebrow="Experiment Notes" statement="Make. Break. Doodle." accent={ACCENT} />
+          <ProjectTakeaway accent={ACCENT} description="Make. Break. Doodle." />
         </div>
       </div>
 
