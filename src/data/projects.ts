@@ -17,6 +17,7 @@ export const projects: Project[] = [
     deployUrl: "https://wobble-doodle.vercel.app/",
     githubUrl: "https://github.com/b-choung/wobble-doodle",
     period: "2026.12",
+    images: ["/images/projects/wobble-doodle.png"],
   },
   {
     id: "regroove",
@@ -44,7 +45,7 @@ export const projects: Project[] = [
     deployUrl: "https://regroove-navy.vercel.app/",
     githubUrl: "https://github.com/b-choung/regroove",
     period: "2026.08",
-    images: ["/images/projects/regroove.gif"],
+    images: ["/images/projects/regroove-doodle.png"],
   },
   {
     id: "googleform-autofill",
@@ -69,7 +70,7 @@ export const projects: Project[] = [
     deployUrl: "https://googleform-autofill.netlify.app/",
     githubUrl: "https://github.com/b-choung/googleform-autofill",
     period: "2026.07",
-    images: ["/images/projects/googleform-autofill.png"],
+    images: ["/images/projects/autofill-doodle.png"],
   },
   {
     id: "portfolio",
@@ -87,6 +88,7 @@ export const projects: Project[] = [
     techStack: ["Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui"],
     githubUrl: "https://github.com/b-choung/portfolio",
     period: "2026.05 – 진행 중",
+    images: ["/images/projects/portfolio-doodle.png"],
   },
   {
     id: "minihub",
@@ -110,7 +112,7 @@ export const projects: Project[] = [
     deployUrl: "https://minihub-b.netlify.app/",
     githubUrl: "https://github.com/b-choung/minihub",
     period: "2026.04 – 진행 중",
-    images: ["/images/projects/minihub.png"],
+    images: ["/images/projects/minihub-doodle.png"],
   },
   {
     id: "tlona",
@@ -204,7 +206,7 @@ export const projects: Project[] = [
     githubUrl:
       "https://github.com/wecode-bootcamp-korea/22-2nd-22percent-frontend",
     period: "2021.07",
-    images: ["/images/projects/22percent.png"],
+    images: ["/images/projects/22percent-doodle.png"],
   },
   {
     id: "mango-peace",
@@ -225,6 +227,6 @@ export const projects: Project[] = [
     githubUrl:
       "https://github.com/wecode-bootcamp-korea/22-1st-mangoPeace-frontend",
     period: "2021.07",
-    images: ["/images/projects/mango.png"],
+    images: ["/images/projects/mango-doodle.png"],
   },
 ];
