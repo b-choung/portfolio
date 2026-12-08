@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import AboutHero from "@/components/about/AboutHero";
 import ThingsAboutMeSection from "@/components/about/ThingsAboutMeSection";
-import ManifestoSection from "@/components/about/ManifestoSection";
+import NoteToMyselfSection from "@/components/about/NoteToMyselfSection";
 import CurrentlyExploringSection from "@/components/about/CurrentlyExploringSection";
 import ExperienceSection from "@/components/home/experience/ExperienceSection";
 import SkillsSection from "@/components/home/skills/SkillsSection";
@@ -26,7 +26,7 @@ export default function AboutPage() {
         <ThingsAboutMeSection />
       </Reveal>
 
-      <ManifestoSection />
+      <NoteToMyselfSection />
 
       <Reveal>
         <ExperienceSection experiences={experiences} />
