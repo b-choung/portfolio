@@ -4,6 +4,7 @@ import PlaygroundSection from "@/components/home/playground/PlaygroundSection";
 import AboutPreviewSection from "@/components/home/about-preview/AboutPreviewSection";
 import NotesSection from "@/components/home/notes/NotesSection";
 import ContactSection from "@/components/home/contact/ContactSection";
+import Footer from "@/components/home/footer/Footer";
 import Reveal from "@/components/common/Reveal";
 import { projects } from "@/data/projects";
 
@@ -42,6 +43,10 @@ export default function Home() {
           <ContactSection />
         </Reveal>
       </div>
+
+      <Reveal>
+        <Footer />
+      </Reveal>
     </main>
   );
 }
