@@ -37,7 +37,11 @@ export default function StockfolioCaseStudy({ project }: { project: Project }) {
 
           <ProjectFigure
             accent={ACCENT}
-            caption="Fig. 01 — 공개된 스크린샷이 없어 포인트 컬러로 대체했습니다."
+            caption="Fig. 01"
+            src={project.images?.[0]}
+            alt={project.title}
+            width={724}
+            height={454}
             className="mb-16 md:mb-20"
           />
 
