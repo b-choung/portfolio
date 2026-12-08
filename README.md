@@ -1,14 +1,26 @@
-# Portfolio
+# b-choung — Portfolio
 
-🔗 [https://bchoung.netlify.app/](https://bchoung.netlify.app/)
+🔗 [https://bchoung.netlify.app](https://bchoung.netlify.app)
 
-프론트엔드 개발자 포트폴리오 웹사이트. Modern Grotesque 컨셉 — 딥 네이비 다크 테마와
-바이올렛 단일 강조색, 절제된 타이포·여백으로 구성했습니다.
+프론트엔드 개발자 **b-choung**의 개인 포트폴리오입니다.
+
+실무 경험과 기술적 역량뿐 아니라 개발자로서의 호기심, 창의성, 실험적인 태도를
+전달하는 것을 목표로 합니다. GitHub, 기술 블로그 [Wobble
+Doodle](https://wobble-doodle.vercel.app)과 동일한 개인 브랜드 정체성을
+공유합니다.
+
+**Design Concept**: Playful Editorial — 정돈된 에디토리얼 레이아웃 위에
+손그림과 비정형적인 시각 요소를 제한적으로 사용합니다. 장식보다 콘텐츠의
+가독성과 사용성을 우선합니다.
+
+> Professionally curious. Occasionally wobbly.
+> A little bit of code, a little bit of whimsy.
 
 ## 기술 스택
 
-- Next.js 16 (App Router) · React 19 · TypeScript
-- Tailwind CSS 4 · shadcn/ui (base-ui)
+- Next.js 16 (App Router, Turbopack) · React 19 · TypeScript
+- Tailwind CSS 4
+- shadcn/ui 기반 (base-ui, class-variance-authority)
 - react-icons
 
 ## 시작하기
@@ -32,19 +44,44 @@ npm run dev
 ## 구조
 
 ```
+docs/
+├── BRAND.md           # 브랜드 정체성, 핵심 가치, 카피라이팅 원칙
+├── DESIGN_SYSTEM.md    # 색상, 타이포그래피, 레이아웃, 컴포넌트, 모션
+├── PAGE_GUIDE.md        # 페이지별 구성, 콘텐츠 우선순위, UX 원칙
+└── references/           # 디자인 시안·레퍼런스 에셋
+
 src/
-├── app/            # 라우트 (홈, 프로젝트 상세)
-├── components/     # ui / common / 섹션별 컴포넌트
-├── data/           # 개인정보·프로젝트·경력 등 콘텐츠
+├── app/
+│   ├── page.tsx                  # Home (Hero / Selected Work / Playground / About / Notes / Contact)
+│   ├── about/page.tsx             # About
+│   └── projects/[id]/page.tsx     # 프로젝트 상세 (큐레이션 케이스 스터디 또는 공용 레이아웃)
+├── components/
+│   ├── ui/        # shadcn/ui 기반 컴포넌트 (필요한 것만 추가)
+│   ├── common/    # 페이지 전반에서 재사용되는 doodle·섹션 래퍼 등
+│   ├── home/      # Home 섹션별 컴포넌트 (hero / work / playground / about-preview / notes / contact / footer)
+│   ├── about/     # About 페이지 전용 컴포넌트
+│   └── projects/  # 프로젝트 상세 공용 컴포넌트 + case-studies/
+├── data/    # 개인정보·프로젝트·경력·학력·스킬 등 콘텐츠
 ├── types/
 └── lib/
 ```
 
-콘텐츠 수정은 `src/data/` 파일만 편집하면 됩니다.
+콘텐츠 수정은 대부분 `src/data/` 파일 편집만으로 가능합니다.
+
+## 작업 전 참고 문서
+
+디자인·콘텐츠 관련 의사결정 전에 `docs/` 아래 문서를 먼저 확인합니다.
+
+- `docs/BRAND.md` — 브랜드 정체성, 슬로건, 톤앤매너
+- `docs/DESIGN_SYSTEM.md` — 컬러 토큰, 타이포그래피, 레이아웃, doodle 컴포넌트 목록
+- `docs/PAGE_GUIDE.md` — 페이지별 콘텐츠 구조와 우선순위
 
 ## 규칙
 
-- UI는 shadcn/ui로 통일, 로그인·DB 없이 LocalStorage만 사용
-- 컴포넌트 1개 200줄 초과 금지
+- UI 컴포넌트는 shadcn/ui 기반으로 통일하고 브랜드 디자인 시스템에 맞게 커스터마이징합니다.
+- 로그인·인증·데이터베이스를 사용하지 않습니다. 클라이언트 저장이 필요하면 LocalStorage만 사용합니다.
+- 단일 컴포넌트는 200줄을 넘지 않도록 책임에 따라 분리합니다.
+- 기존 프로젝트 데이터·콘텐츠를 임의로 삭제하거나 변경하지 않습니다.
+- 확인되지 않은 경력·성과·수치를 임의로 생성하지 않습니다.
 
 자세한 디자인/코딩 컨벤션은 [CLAUDE.md](./CLAUDE.md) 참고.
