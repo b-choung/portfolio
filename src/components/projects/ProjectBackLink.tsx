@@ -3,7 +3,9 @@
 import { useRouter } from "next/navigation";
 import { FiArrowLeft } from "react-icons/fi";
 
-export default function BackButton() {
+/** Returns to wherever the visitor came from (history back + view transition
+ * when supported), labeled to match the approved reference exactly. */
+export default function ProjectBackLink() {
   const router = useRouter();
 
   const handleClick = () => {
@@ -19,10 +21,10 @@ export default function BackButton() {
   return (
     <button
       onClick={handleClick}
-      className="ink-underline inline-flex items-center gap-2 text-sm font-mono text-muted-foreground hover:text-primary transition-colors mb-10 tracking-widest uppercase"
+      className="nav-link inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-ink transition-colors"
     >
-      <FiArrowLeft size={14} />
-      돌아가기
+      <FiArrowLeft size={14} aria-hidden="true" />
+      Back to work
     </button>
   );
 }

@@ -35,7 +35,7 @@ export const projects: Project[] = [
     techStack: [
       "Next.js",
       "TypeScript",
-      "Superbase",
+      "Supabase",
       "Cheerio",
       "Vercel",
       "Tailwind CSS",
