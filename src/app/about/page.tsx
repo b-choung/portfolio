@@ -2,10 +2,11 @@ import type { Metadata } from "next";
 import AboutHero from "@/components/about/AboutHero";
 import ThingsAboutMeSection from "@/components/about/ThingsAboutMeSection";
 import NoteToMyselfSection from "@/components/about/NoteToMyselfSection";
-import CurrentlyExploringSection from "@/components/about/CurrentlyExploringSection";
-import ExperienceSection from "@/components/home/experience/ExperienceSection";
-import SkillsSection from "@/components/home/skills/SkillsSection";
-import EducationSection from "@/components/home/education/EducationSection";
+import AboutExperience from "@/components/about/AboutExperience";
+import AboutToolbox from "@/components/about/AboutToolbox";
+import AboutExploring from "@/components/about/AboutExploring";
+import AboutEducation from "@/components/about/AboutEducation";
+import AboutClosing from "@/components/about/AboutClosing";
 import Reveal from "@/components/common/Reveal";
 import { personal } from "@/data/personal";
 import { experiences } from "@/data/experience";
@@ -29,19 +30,23 @@ export default function AboutPage() {
       <NoteToMyselfSection />
 
       <Reveal>
-        <ExperienceSection experiences={experiences} />
+        <AboutExperience experiences={experiences} />
       </Reveal>
 
       <Reveal>
-        <SkillsSection skillCategories={skillCategories} />
+        <AboutToolbox skillCategories={skillCategories} />
       </Reveal>
 
       <Reveal>
-        <CurrentlyExploringSection />
+        <AboutExploring />
       </Reveal>
 
       <Reveal>
-        <EducationSection educations={educations} />
+        <AboutEducation educations={educations} />
+      </Reveal>
+
+      <Reveal>
+        <AboutClosing />
       </Reveal>
     </main>
   );

@@ -1,5 +1,5 @@
 import Doodle from "@/components/common/Doodle";
-import HeroHighlight from "./HeroHighlight";
+import IrregularHighlight from "@/components/common/IrregularHighlight";
 
 /**
  * Hero's left column — plain HTML/CSS, no client state. Reproduces the
@@ -15,7 +15,7 @@ export default function HeroContent() {
       </p>
 
       <h1 className="font-display font-bold text-[42px] sm:text-[48px] md:text-[64px] lg:text-[76px] leading-[1.05] tracking-tight text-ink">
-        <HeroHighlight className="px-1">Professionally</HeroHighlight>
+        <IrregularHighlight className="px-1">Professionally</IrregularHighlight>
         <br />
         curious.
         <br />

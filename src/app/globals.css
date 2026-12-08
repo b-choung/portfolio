@@ -266,6 +266,39 @@
     outline-offset: 4px;
     border-radius: 2px;
   }
+
+  /* Curiosity board stickers — see CuriosityBoard.tsx / CuriositySticker.tsx.
+     Both resting and hover transforms live here (not inline): an inline
+     style="transform:..." would out-specificity a class :hover rule and the
+     hover state would never visibly apply. Named per sticker since each has
+     a different resting angle. */
+  .curiosity-sticker-shape {
+    transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .sticker-hover-ai-products {
+    transform: rotate(-5deg);
+  }
+  .sticker-hover-ai-products:hover {
+    transform: rotate(-1deg) scale(1.03);
+  }
+  .sticker-hover-creative-coding {
+    transform: rotate(6deg);
+  }
+  .sticker-hover-creative-coding:hover {
+    transform: rotate(10deg) scale(1.03);
+  }
+  .sticker-hover-developer-experience {
+    transform: rotate(3deg);
+  }
+  .sticker-hover-developer-experience:hover {
+    transform: rotate(7deg) scale(1.03);
+  }
+  .sticker-hover-llm-automation {
+    transform: rotate(-7deg);
+  }
+  .sticker-hover-llm-automation:hover {
+    transform: rotate(-3deg) scale(1.03);
+  }
 }
 
 @keyframes sticker-kick-code {
@@ -365,6 +398,9 @@
     transition: none !important;
   }
   .nav-link::after {
+    transition: none !important;
+  }
+  .curiosity-sticker-shape {
     transition: none !important;
   }
 }

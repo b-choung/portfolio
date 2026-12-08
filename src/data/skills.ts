@@ -1,34 +1,26 @@
 import { SkillCategory } from "@/types/skill";
 
+// Same technologies as before, regrouped by what they're reached for
+// instead of by language/frontend/tools — see AboutToolbox.
 export const skillCategories: SkillCategory[] = [
   {
-    id: "language",
-    label: "Language",
-    skills: ["TypeScript", "JavaScript"],
+    id: "building",
+    label: "Building things",
+    skills: ["TypeScript", "JavaScript", "React", "Next.js", "Recoil", "SWR", "Tanstack Query"],
   },
   {
-    id: "frontend",
-    label: "Frontend",
-    skills: [
-      "React",
-      "Next.js",
-      "Recoil",
-      "SWR",
-      "Tanstack Query",
-      "Tailwind CSS",
-      "styled-components",
-      "SCSS",
-      "Canvas API",
-      "Chart.js",
-      "Motion(Framer Motion)",
-      "Three.js",
-      "HTML",
-      "CSS",
-    ],
+    id: "styling",
+    label: "Making it look good",
+    skills: ["Tailwind CSS", "styled-components", "SCSS", "HTML", "CSS"],
   },
   {
-    id: "tools",
-    label: "Tools",
+    id: "motion",
+    label: "Making it move",
+    skills: ["Canvas API", "Chart.js", "Motion(Framer Motion)", "Three.js"],
+  },
+  {
+    id: "collaboration",
+    label: "Making it together",
     skills: [
       "Git",
       "Jira",
