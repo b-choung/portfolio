@@ -55,6 +55,7 @@
   --color-lime: var(--lime);
   --color-peach: var(--peach);
   --color-line: var(--line);
+  --color-lavender-stroke: var(--lavender-stroke);
 }
 
 :root {
@@ -66,6 +67,9 @@
   --lime: #c8e8a4;
   --peach: #f4b9b2;
   --line: #d8d2c7;
+  /* Hero reference calls for a slightly deeper lavender for hand-drawn
+     strokes (vs. the lighter --lavender used as sticker fill) */
+  --lavender-stroke: #9b83cb;
 
   --background: var(--paper);
   --foreground: var(--ink);
@@ -218,6 +222,83 @@
     opacity: 1;
     transform: translateY(0);
   }
+
+  /* Hero Playground stickers — real interactive targets, not decoration */
+  .sticker-interactive {
+    cursor: pointer;
+    outline: none;
+  }
+  .sticker-interactive:focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 4px;
+    border-radius: 4px;
+  }
+}
+
+@keyframes sticker-kick-code {
+  0% {
+    transform: rotate(9deg) scale(1);
+  }
+  35% {
+    transform: rotate(-15deg) scale(1.1);
+  }
+  65% {
+    transform: rotate(13deg) scale(0.95);
+  }
+  100% {
+    transform: rotate(9deg) scale(1);
+  }
+}
+@keyframes sticker-kick-star {
+  0% {
+    transform: rotate(-10deg) scale(1);
+  }
+  35% {
+    transform: rotate(16deg) scale(1.12);
+  }
+  65% {
+    transform: rotate(-14deg) scale(0.94);
+  }
+  100% {
+    transform: rotate(-10deg) scale(1);
+  }
+}
+@keyframes sticker-kick-question {
+  0% {
+    transform: rotate(-12deg);
+  }
+  35% {
+    transform: rotate(10deg);
+  }
+  65% {
+    transform: rotate(-18deg);
+  }
+  100% {
+    transform: rotate(-12deg);
+  }
+}
+@keyframes sticker-wiggle-question {
+  0%,
+  100% {
+    transform: rotate(-12deg);
+  }
+  25% {
+    transform: rotate(-19deg);
+  }
+  75% {
+    transform: rotate(-5deg);
+  }
+}
+@keyframes sticker-spin-asterisk {
+  0% {
+    transform: rotate(0deg);
+  }
+  60% {
+    transform: rotate(25deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
 }
 
 /* View Transitions — project card -> detail page (see ViewTransitionLink, BackButton) */
@@ -245,5 +326,9 @@
   .doodle-stroke {
     transition: none !important;
     stroke-dashoffset: 0 !important;
+  }
+  .sticker-interactive {
+    animation: none !important;
+    transition: none !important;
   }
 }

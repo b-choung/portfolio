@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
-import SectionWrapper from "@/components/common/SectionWrapper";
+import AboutHero from "@/components/about/AboutHero";
+import ThingsAboutMeSection from "@/components/about/ThingsAboutMeSection";
+import ManifestoSection from "@/components/about/ManifestoSection";
+import CurrentlyExploringSection from "@/components/about/CurrentlyExploringSection";
 import ExperienceSection from "@/components/home/experience/ExperienceSection";
 import SkillsSection from "@/components/home/skills/SkillsSection";
 import EducationSection from "@/components/home/education/EducationSection";
@@ -17,18 +20,13 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <main className="flex-1 pt-16">
-      <SectionWrapper accent="butter" spacing="tight">
-        {/* Plain heading */}
-        <h1 className="font-display font-semibold text-5xl md:text-6xl tracking-tight text-foreground mb-8">
-          A little about me.
-        </h1>
-        <p className="text-foreground text-lg md:text-xl leading-relaxed max-w-2xl">
-          {personal.bio.split("\n").join(" ")} 메타버스 서비스 초기 설계부터
-          출시·운영까지 경험하며 공통 컴포넌트와 프론트엔드 구조를 설계해왔고,
-          기획·디자인 직군과의 협업 속에서 문제를 구체적인 화면으로
-          풀어내는 과정을 즐깁니다.
-        </p>
-      </SectionWrapper>
+      <AboutHero />
+
+      <Reveal>
+        <ThingsAboutMeSection />
+      </Reveal>
+
+      <ManifestoSection />
 
       <Reveal>
         <ExperienceSection experiences={experiences} />
@@ -36,6 +34,10 @@ export default function AboutPage() {
 
       <Reveal>
         <SkillsSection skillCategories={skillCategories} />
+      </Reveal>
+
+      <Reveal>
+        <CurrentlyExploringSection />
       </Reveal>
 
       <Reveal>

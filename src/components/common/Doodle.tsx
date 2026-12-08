@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 
-type DoodleVariant = "underline" | "circle" | "star" | "arrow" | "scribble";
+type DoodleVariant = "underline" | "circle" | "star" | "arrow" | "scribble" | "arc";
 
 interface DoodleProps {
   variant: DoodleVariant;
@@ -31,6 +31,10 @@ const PATHS: Record<DoodleVariant, { viewBox: string; d: string }> = {
   scribble: {
     viewBox: "0 0 90 20",
     d: "M2 14C12 4 18 16 28 8C38 1 44 18 54 9C64 1 70 15 88 7",
+  },
+  arc: {
+    viewBox: "0 0 100 14",
+    d: "M2 11 Q50 2 98 9",
   },
 };
 
