@@ -52,21 +52,22 @@ docs/
 
 src/
 ├── app/
-│   ├── page.tsx                  # Home (Hero / Selected Work / Playground / About / Notes / Contact)
+│   ├── page.tsx                  # Home (Hero / Selected Work / Playground / About / Notes / Résumé / Contact)
 │   ├── about/page.tsx             # About
 │   └── projects/[id]/page.tsx     # 프로젝트 상세 (큐레이션 케이스 스터디 또는 공용 레이아웃)
 ├── components/
 │   ├── ui/        # shadcn/ui 기반 컴포넌트 (필요한 것만 추가)
 │   ├── common/    # 페이지 전반에서 재사용되는 doodle·섹션 래퍼 등
-│   ├── home/      # Home 섹션별 컴포넌트 (hero / work / playground / about-preview / notes / contact / footer)
+│   ├── home/      # Home 섹션별 컴포넌트 (hero / work / playground / about-preview / notes / resume / contact / footer)
 │   ├── about/     # About 페이지 전용 컴포넌트
 │   └── projects/  # 프로젝트 상세 공용 컴포넌트 + case-studies/
-├── data/    # 개인정보·프로젝트·경력·학력·스킬 등 콘텐츠
+├── data/    # 개인정보·프로젝트·경력·학력·스킬·이력서 경로 등 콘텐츠
 ├── types/
 └── lib/
 ```
 
 콘텐츠 수정은 대부분 `src/data/` 파일 편집만으로 가능합니다.
+이력서를 교체할 때는 `public/resume/`의 PDF를 바꾸고 `src/data/resume.ts`의 경로와 파일명을 함께 수정합니다.
 
 ## 작업 전 참고 문서
 

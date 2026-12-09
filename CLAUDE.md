@@ -28,7 +28,7 @@ GitHub, 기술 블로그 Wobble Doodle과 동일한 개인 브랜드
 
 ## 기술 스택
 
-- Next.js 15
+- Next.js 16
 - React 19
 - Tailwind CSS 4
 - shadcn/ui
