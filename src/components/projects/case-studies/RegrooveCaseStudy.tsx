@@ -31,7 +31,7 @@ export default function RegrooveCaseStudy({ project }: { project: Project }) {
 
           <ProjectMetadata
             items={[
-              { label: "Role / Type", value: "Frontend / Personal" },
+              { label: "Role / Type", value: "Fullstack / Personal" },
               { label: "Period", value: project.period },
               { label: "Stack", value: project.techStack.join(" · ") },
             ]}
@@ -77,9 +77,13 @@ export default function RegrooveCaseStudy({ project }: { project: Project }) {
               구현했습니다. Cheerio를 활용해 페이지를 파싱하고, JSON-LD와 Open
               Graph 메타데이터에서 정보를 우선적으로 추출합니다. 부족한 정보는
               Claude API를 통해 보완하고, 자동 추출이 어려운 경우에는 수동으로
-              입력할 수 있도록 폴백 구조를 설계했습니다. AI에 모든 처리를
-              맡기기보다, 기존의 구조화된 데이터를 최대한 활용하고 필요한 부분에
-              AI를 사용하는 방식을 선택했습니다.
+              입력할 수 있도록 폴백 구조를 설계했습니다.
+              <br />
+              <br />
+              AI에 모든 처리를 맡기기보다, 기존의 구조화된 데이터를 최대한
+              활용하고 필요한 부분에 AI를 사용하는 방식을 선택했습니다. 그 결과
+              공고 1건 등록에 약 2분 걸리던 작업이 URL 입력 한 번으로 끝나,
+              중앙값 2.8초(평균 3.1초)로 줄었습니다.
             </ProjectBodyText>
             <Image
               src="/images/visualizations/regroove-1.svg"
@@ -98,12 +102,14 @@ export default function RegrooveCaseStudy({ project }: { project: Project }) {
               공고 파서의 동작을 측정하는 과정에서 모든 테스트 결과가 LLM 단계로
               기록되는 현상을 발견했습니다. 원인을 분석해 보니 메타데이터 추출
               로직의 한계와 실제 정보 보완 여부에 관계없이 LLM 사용으로 기록되는
-              측정 방식에 문제가 있었습니다. 측정 로직을 개선하고 원티드 채용
-              공고 20건을 대상으로 다시 테스트했습니다. JSON-LD만으로 제목과
-              회사명을 모두 추출할 수 있었고, LLM은 기존 방식으로 추출하지 못한
-              요구 기술 정보를 20건 중 19건에서 보완했습니다. 단순히 AI를
-              적용하는 것보다 AI가 어디에서, 얼마나, 어떤 가치를 만들어내는지
-              확인하는 과정이 더 흥미로운 실험이었습니다.
+              측정 방식에 문제가 있었습니다.
+              <br />
+              <br />
+              측정 로직을 개선하고 원티드 채용 공고 20건을 대상으로 다시
+              테스트했습니다. 제목과 회사명은 JSON-LD만으로 20건 모두 추출할 수
+              있었습니다. LLM은 비어 있던 요구 기술을 20건 중 19건(95%)
+              보완했지만, 비어 있던 마감일은 16건 중 하나도 채우지 못했습니다.
+              이 파서에서 LLM의 실제 역할은 요구 기술 추출이었습니다.
             </ProjectBodyText>
             <Image
               src="/images/visualizations/regroove-2.svg"

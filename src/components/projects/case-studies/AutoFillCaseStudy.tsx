@@ -58,11 +58,11 @@ export default function AutoFillCaseStudy({ project }: { project: Project }) {
             heading="Why do the same thing twice?"
           >
             <ProjectBodyText lead="이미 입력한 데이터를 다시 입력해야 한다면?">
-              매일 약 3시간을 엑셀에 정리된 데이터를 Google Form에 옮겨 적는
-              일에 사용하는 친구가 있었습니다. 이미 존재하는 정보를 반복해서
-              입력하는 과정이 꼭 필요한 일인지 의문이 들었습니다. 조금의 코드로
-              누군가의 하루를 가볍게 만들 수 있지 않을까 하는 생각에서 시작한
-              작은 자동화 프로젝트입니다.
+              매일 엑셀에 쌓인 100~200건의 데이터를 구글폼에 한 건씩 옮기느라,
+              한 건에 1분 가까이, 하루 많게는 3시간 넘게 쓰고 있었습니다. 이미
+              존재하는 정보를 반복해서 입력하는 과정이 꼭 필요한 일인지 의문이
+              들었습니다. 조금의 코드로 누군가의 하루를 가볍게 만들 수 있지
+              않을까 하는 생각에서 시작한 작은 자동화 프로젝트입니다.
             </ProjectBodyText>
           </ProjectSection>
 
@@ -95,6 +95,16 @@ export default function AutoFillCaseStudy({ project }: { project: Project }) {
               흐름을 이해하고 직접 제어할 수 있는 경험을 중요하게 생각했습니다.
               기술적으로 더 복잡한 도구를 만드는 것보다 사용자의 기존 업무
               방식에 자연스럽게 녹아드는 도구를 만드는 데 집중했습니다.
+            </ProjectBodyText>
+          </ProjectSection>
+
+          <ProjectSection eyebrow="The Result" heading="Five seconds a row.">
+            <ProjectBodyText lead="달라진 것은 과연 시간뿐일까?">
+              건당 입력 시간이 약 1분에서 5초로 줄었고(약 92% 감소), 하루 많게는
+              3시간 이상 걸리던 업무가 확인 과정을 포함해 1~2시간으로
+              줄었습니다. 친구는 업무가 끝난 11월 말까지 약 4개월 동안 이 도구를
+              썼고, 동료 3명에게 직접 사용법을 알려 주어 실사용자는 4명이
+              되었습니다.
             </ProjectBodyText>
           </ProjectSection>
 
