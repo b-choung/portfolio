@@ -5,13 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { ArrowUpRight } from "lucide-react";
 import { personal } from "@/data/personal";
-
-// The résumé PDF isn't in the project yet (intended path:
-// public/resume/resume-ko.pdf, same file the home page's Résumé Download
-// section will eventually link to). Until it exists, this button can't open
-// a real file, so it surfaces this message instead — swap for a real
-// `<a href=... target="_blank" rel="noopener noreferrer">` once it is.
-const RESUME_NOT_READY_MESSAGE = "아직 준비 중이에요. 조금만 기다려 주세요!";
+import { resume } from "@/data/resume";
 
 /**
  * Minimal editorial header — a wordmark and three text links sitting
@@ -86,15 +80,16 @@ export default function NavBar() {
               </span>
             </a>
           </div>
-          <button
-            type="button"
-            onClick={() => window.alert(RESUME_NOT_READY_MESSAGE)}
-            aria-label="이력서 PDF 열람 (준비 중)"
+          <a
+            href={resume.href}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="이력서 PDF 열람 (새 탭에서 열림)"
             className="inline-flex h-11 items-center gap-1 sm:gap-1.5 rounded-full border border-ink px-3 sm:px-4 text-ink transition-colors duration-200 hover:bg-lavender focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
           >
             Résumé
             <ArrowUpRight size={14} aria-hidden="true" />
-          </button>
+          </a>
         </div>
       </nav>
     </header>
