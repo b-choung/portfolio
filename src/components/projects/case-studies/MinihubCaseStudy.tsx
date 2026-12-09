@@ -56,12 +56,12 @@ export default function MinihubCaseStudy({ project }: { project: Project }) {
             heading="An idea is worth making."
           >
             <ProjectBodyText lead="모든 아이디어가 거창할 필요는 없으니까.">
-              바이브 코딩이라는 새로운 개발 방식을 직접 경험해 보고 싶었습니다.
-              무엇을 만들지 고민하다가, 하나의 완성된 서비스를 만드는 대신
-              일상에서 떠오르는 작은 아이디어들을 하나씩 구현해 보기로 했습니다.
-              필요해서 만들어 본 것, 재미있을 것 같아서 만들어 본 것, 그저
-              가능성이 궁금해서 만들어 본 것까지. MiniHub는 그렇게 작은
-              호기심들을 모아 놓은 저만의 실험 공간입니다.
+              AI-assisted Development이라는 새로운 개발 방식을 직접 경험해 보고
+              싶었습니다. 무엇을 만들지 고민하다가, 하나의 완성된 서비스를
+              만드는 대신 일상에서 떠오르는 작은 아이디어들을 하나씩 구현해
+              보기로 했습니다. 필요해서 만들어 본 것, 재미있을 것 같아서 만들어
+              본 것, 그저 가능성이 궁금해서 만들어 본 것까지. MiniHub는 그렇게
+              작은 호기심들을 모아 놓은 저만의 실험 공간입니다.
             </ProjectBodyText>
           </ProjectSection>
 
