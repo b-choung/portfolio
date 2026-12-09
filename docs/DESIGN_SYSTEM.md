@@ -281,18 +281,13 @@ Caveat는 필수 폰트가 아니며 손글씨 표현이 필요한
 - 캐릭터와 마스코트를 기본 장식으로 사용하지 않습니다.
 - 이모지를 주요 디자인 요소로 사용하지 않습니다.
 
-### Suggested Components
-
-- Doodle
-- HighlightText
-- ScribbleUnderline
-- HandDrawnArrow
-- SectionLabel
+### Component Rules
 
 필요한 컴포넌트만 구현합니다.
 사용되지 않는 장식 컴포넌트를 미리 생성하지 않습니다.
+새 장식 컴포넌트를 만들면 아래 구현 목록에 이름, 위치, 별도로 분리한 이유를 함께 추가합니다.
 
-### Implemented Doodle Components (Work Page Bottom Section)
+### Implemented Doodle Components (Home Bottom Section)
 
 Home 하단 섹션(More than just code. / Scribbles & Notes / Let's make
 something. / Footer) 리디자인에서 추가된 공통 컴포넌트입니다.
@@ -410,37 +405,28 @@ cubic-bezier(0.22, 1, 0.36, 1)
 
 Reveal:
 
-- 유지
-- 이동 거리와 지연 시간을 줄여 자연스럽게 조정
-- 콘텐츠를 과도하게 늦게 노출하지 않음
+- 짧은 이동 거리와 지연 시간을 사용합니다.
+- 콘텐츠를 과도하게 늦게 노출하지 않습니다.
 
 KineticText:
 
-- Hero에서만 제한적으로 사용
-- 과도한 글자 단위 분해 및 반복 모션 제거
-- 하이라이트 또는 밑줄 등장 모션으로 대체 가능
+- Hero에서만 제한적으로 사용합니다.
+- 글자 단위 분해와 반복 모션을 사용하지 않습니다.
 
 ViewTransitionLink / BackButton:
 
-- 기존 기능 유지
-- 짧고 자연스러운 페이지 전환 적용
-- 미지원 환경에서도 기본 내비게이션 보장
+- 짧고 자연스러운 페이지 전환을 사용합니다.
+- 미지원 환경에서도 기본 내비게이션을 보장합니다.
 
 Magnetic:
 
-- 필요한 CTA에서만 제한적으로 사용
-- 버튼의 실제 클릭 영역을 불안정하게 만들지 않음
+- 필요한 CTA에서만 제한적으로 사용합니다.
+- 버튼의 실제 클릭 영역을 불안정하게 만들지 않습니다.
 
-CustomCursor:
+CustomCursor, GlowBlob:
 
-- 기본적으로 제거
-- 시스템 커서를 유지
-- 장식적인 커서 효과가 사용성을 저해하지 않도록 함
-
-GlowBlob:
-
-- 제거
-- 필요 시 정적인 파스텔 도형으로 대체
+- 제거했습니다. 시스템 커서를 유지하고, 필요하면 정적인 파스텔 도형을 사용합니다.
+- 다시 추가하지 않습니다.
 
 ### Motion Restrictions
 
