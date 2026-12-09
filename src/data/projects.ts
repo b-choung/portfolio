@@ -120,7 +120,11 @@ export const projects: Project[] = [
     ],
     deployUrl: "https://minihub-b.netlify.app/",
     githubUrl: "https://github.com/b-choung/minihub",
-    keywords: ["Rapid Prototyping", "AI Experiments", "Vibe Coding"],
+    keywords: [
+      "Rapid Prototyping",
+      "AI Experiments",
+      "AI-assisted Development",
+    ],
     period: "2026.04 – 진행 중",
     images: ["/images/projects/minihub-doodle.png"],
   },
