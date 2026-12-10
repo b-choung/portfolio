@@ -1,14 +1,14 @@
 "use client";
 
 import { useRef, useState } from "react";
+import { AsteriskMark } from "./heroShapes";
 
 /**
- * Small hand-drawn asterisk — reproduces hero-playground.svg's position and
- * path data exactly. No fill shape of its own, so an invisible hit-circle
- * widens the hover/click/focus target. Hover or click/Enter gives a short
- * rotation back to rest.
+ * Small lavender asterisk. No fill shape of its own, so an invisible
+ * hit-circle widens the hover/click/focus target. Hover or click/Enter gives
+ * a short rotation back to rest.
  */
-export default function Asterisk() {
+export default function Asterisk({ x, y, scale }: { x: number; y: number; scale: number }) {
   const [spinning, setSpinning] = useState(false);
   const timeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
@@ -27,7 +27,7 @@ export default function Asterisk() {
   };
 
   return (
-    <g transform="translate(108 27)">
+    <g transform={`translate(${x} ${y}) scale(${scale})`}>
       <g
         role="button"
         tabIndex={0}
@@ -43,13 +43,8 @@ export default function Asterisk() {
           animation: spinning ? "sticker-spin-asterisk 0.32s ease-out" : undefined,
         }}
       >
-        <circle r={14} fill="transparent" />
-        <path
-          d="M-8 0 L8 0 M0 -8 L0 8 M-6 -6 L6 6 M6 -6 L-6 6"
-          stroke="var(--ink)"
-          strokeWidth={1.7}
-          strokeLinecap="round"
-        />
+        <circle r={45} fill="transparent" />
+        <AsteriskMark />
       </g>
     </g>
   );

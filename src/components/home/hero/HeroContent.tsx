@@ -14,7 +14,7 @@ export default function HeroContent() {
         HELLO, INTERNET!
       </p>
 
-      <h1 className="font-display font-bold text-[42px] sm:text-[48px] md:text-[64px] lg:text-[76px] leading-[1.05] tracking-tight text-ink">
+      <h1 className="font-display font-bold text-[42px] sm:text-[48px] md:text-[64px] lg:text-[5.9375vw] xl:text-[76px] leading-[1.05] tracking-tight text-ink">
         <IrregularHighlight className="px-1">Professionally</IrregularHighlight>
         <br />
         curious.
