@@ -13,8 +13,7 @@ import { personal } from "@/data/personal";
 
 const ACCENT = "lime";
 
-/** Matches docs/references/projects/06-auto-fill.png — last in the curated
- * six, so "Up Next" points back to the full project list. */
+/** Last in the curated six, so "Up Next" points back to the full project list. */
 export default function AutoFillCaseStudy({ project }: { project: Project }) {
   return (
     <main className="flex-1 px-6 md:px-10 lg:px-16 pt-12 pb-24 max-w-300 mx-auto w-full">

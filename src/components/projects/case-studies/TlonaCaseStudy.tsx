@@ -11,8 +11,7 @@ import ProjectClosing from "../ProjectClosing";
 
 const ACCENT = "lavender";
 
-/** The flagship case study — deepest of the six, matching
- * docs/references/projects/01-metaverse.png. */
+/** The flagship case study — deepest of the six. */
 export default function TlonaCaseStudy({ project }: { project: Project }) {
   return (
     <main className="flex-1 px-6 md:px-10 lg:px-16 pt-12 pb-24 max-w-300 mx-auto w-full">

@@ -12,8 +12,7 @@ import Image from "next/image";
 
 const ACCENT = "lime";
 
-/** Matches docs/references/projects/09-22percent.png. A wecode bootcamp
- * team project — framed as participation, not a solo lead. */
+/** A wecode bootcamp team project — framed as participation, not a solo lead. */
 export default function TwentyTwoPercentCaseStudy({
   project,
 }: {
