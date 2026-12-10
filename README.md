@@ -1,5 +1,7 @@
 # b-choung — Portfolio
 
+![b-choung — A developer who builds, explores, and doodles.](./public/images/banner.png)
+
 🔗 [https://bchoung.netlify.app](https://bchoung.netlify.app)
 
 프론트엔드 개발자 **b-choung**의 개인 포트폴리오입니다.
@@ -34,12 +36,12 @@ npm run dev
 
 ## 스크립트
 
-| 명령 | 설명 |
-| --- | --- |
-| `npm run dev` | 개발 서버 실행 |
-| `npm run build` | 프로덕션 빌드 |
+| 명령            | 설명           |
+| --------------- | -------------- |
+| `npm run dev`   | 개발 서버 실행 |
+| `npm run build` | 프로덕션 빌드  |
 | `npm run start` | 빌드 결과 실행 |
-| `npm run lint` | ESLint 검사 |
+| `npm run lint`  | ESLint 검사    |
 
 ## 구조
 
