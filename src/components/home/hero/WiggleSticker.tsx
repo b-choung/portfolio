@@ -1,16 +1,15 @@
 "use client";
 
 import { useRef, useState } from "react";
+import type { StickerProps } from "./TiltSticker";
 
 const BASE_ROTATE = -12;
 
 /**
- * Butter question sticker — reproduces hero-playground.svg's position/
- * rotation/path data exactly. Hover gives a small left-right wiggle (a
- * finite 2-iteration keyframe, not an infinite loop); click/Enter gives a
- * short kick back to rest.
+ * Hover gives a small left-right wiggle (a finite 2-iteration keyframe, not
+ * an infinite loop); click/Enter gives a short kick back to rest.
  */
-export default function QuestionSticker() {
+export default function WiggleSticker({ x, y, rotate, label, children }: StickerProps) {
   const [wiggling, setWiggling] = useState(false);
   const [kicking, setKicking] = useState(false);
   const timeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -42,17 +41,16 @@ export default function QuestionSticker() {
       : undefined;
 
   return (
-    <g transform="translate(37 147)">
+    <g transform={`translate(${x} ${y}) rotate(${rotate - BASE_ROTATE})`}>
       <g
-        role="button"
-        tabIndex={0}
-        aria-label="손그림 물음표 스티커 — 눌러보면 살짝 반동합니다"
+        {...(label
+          ? { role: "button", tabIndex: 0, "aria-label": label, onKeyDown: handleKeyDown }
+          : { "aria-hidden": true })}
         className="sticker-interactive"
         onMouseEnter={handleMouseEnter}
         onMouseLeave={() => setWiggling(false)}
         onAnimationEnd={() => setWiggling(false)}
         onClick={handleActivate}
-        onKeyDown={handleKeyDown}
         style={{
           transformBox: "fill-box",
           transformOrigin: "center",
@@ -61,22 +59,7 @@ export default function QuestionSticker() {
           animation,
         }}
       >
-        <path
-          d="M-27 -18 Q2 -24 29 -18 L26 20 Q0 26 -28 18Z"
-          fill="var(--butter)"
-          stroke="var(--ink)"
-          strokeWidth={1.4}
-        />
-        <text
-          x="0"
-          y="9"
-          textAnchor="middle"
-          fontFamily="var(--font-mono)"
-          fontSize={25}
-          fill="var(--ink)"
-        >
-          ?
-        </text>
+        {children}
       </g>
     </g>
   );

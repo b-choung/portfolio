@@ -1,16 +1,28 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useRef, useState, type ReactNode } from "react";
 
 const BASE_ROTATE = 9;
 const HOVER_ROTATE = 13;
 
+export type StickerProps = {
+  /** Center of the sticker in HeroPlayground's viewBox units */
+  x: number;
+  y: number;
+  /** Resting angle on screen. The difference from BASE_ROTATE is applied on
+   *  the outer group, so the hover/kick keyframes below run unchanged. */
+  rotate: number;
+  /** Omit to make the sticker mouse-only decoration: no tab stop, hidden
+   *  from assistive tech. */
+  label?: string;
+  children: ReactNode;
+};
+
 /**
- * The playground's largest, central object — reproduces hero-playground.svg's
- * lavender code sticker exactly (position, rotation, path data). Hover tilts
- * it a little further; click/Enter gives a quick bounce-and-kick back to rest.
+ * Hover tilts the sticker a little further; click/Enter gives a quick
+ * bounce-and-kick back to rest.
  */
-export default function CodeSticker() {
+export default function TiltSticker({ x, y, rotate, label, children }: StickerProps) {
   const [hovered, setHovered] = useState(false);
   const [kicking, setKicking] = useState(false);
   const timeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -30,16 +42,15 @@ export default function CodeSticker() {
   };
 
   return (
-    <g transform="translate(65 62)">
+    <g transform={`translate(${x} ${y}) rotate(${rotate - BASE_ROTATE})`}>
       <g
-        role="button"
-        tabIndex={0}
-        aria-label="손그림 코드 스티커 — 눌러보면 통통 튕깁니다"
+        {...(label
+          ? { role: "button", tabIndex: 0, "aria-label": label, onKeyDown: handleKeyDown }
+          : { "aria-hidden": true })}
         className="sticker-interactive"
         onMouseEnter={() => setHovered(true)}
         onMouseLeave={() => setHovered(false)}
         onClick={handleActivate}
-        onKeyDown={handleKeyDown}
         style={{
           transformBox: "fill-box",
           transformOrigin: "center",
@@ -50,20 +61,7 @@ export default function CodeSticker() {
             : undefined,
         }}
       >
-        <path
-          d="M-39 -32 Q0 -44 37 -28 L40 29 Q5 42 -39 29Z"
-          fill="var(--lavender)"
-          stroke="var(--ink)"
-          strokeWidth={1.5}
-        />
-        <path
-          d="M-17 -9 L-28 0 L-17 9 M17 -9 L28 0 L17 9 M6 -17 L-6 17"
-          fill="none"
-          stroke="var(--ink)"
-          strokeWidth={3}
-          strokeLinecap="round"
-          strokeLinejoin="round"
-        />
+        {children}
       </g>
     </g>
   );
