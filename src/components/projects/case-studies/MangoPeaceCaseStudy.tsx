@@ -12,8 +12,7 @@ import Image from "next/image";
 
 const ACCENT = "butter";
 
-/** Matches docs/references/projects/10-mango-peace.png. A wecode bootcamp
- * team project — the earliest project in this collection. */
+/** A wecode bootcamp team project — the earliest project in this collection. */
 export default function MangoPeaceCaseStudy({ project }: { project: Project }) {
   return (
     <main className="flex-1 px-6 md:px-10 lg:px-16 pt-12 pb-24 max-w-300 mx-auto w-full">

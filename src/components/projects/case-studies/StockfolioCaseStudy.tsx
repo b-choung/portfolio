@@ -11,7 +11,6 @@ import Image from "next/image";
 
 const ACCENT = "peach";
 
-/** Matches docs/references/projects/03-recruitment.png. */
 export default function StockfolioCaseStudy({ project }: { project: Project }) {
   return (
     <main className="flex-1 px-6 md:px-10 lg:px-16 pt-12 pb-24 max-w-300 mx-auto w-full">

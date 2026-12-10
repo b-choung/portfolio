@@ -12,7 +12,6 @@ import Image from "next/image";
 
 const ACCENT = "peach";
 
-/** Matches docs/references/projects/07-wobble-doodle.png. */
 export default function WobbleDoodleCaseStudy({
   project,
 }: {

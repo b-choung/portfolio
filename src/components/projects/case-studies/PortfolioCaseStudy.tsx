@@ -12,8 +12,7 @@ import Image from "next/image";
 
 const ACCENT = "lavender";
 
-/** Matches docs/references/projects/08-portfolio.png. Self-referential by
- * nature — the page the visitor is reading this on IS the project. */
+/** Self-referential by nature — the page the visitor is reading this on IS the project. */
 export default function PortfolioCaseStudy({ project }: { project: Project }) {
   return (
     <main className="flex-1 px-6 md:px-10 lg:px-16 pt-12 pb-24 max-w-300 mx-auto w-full">

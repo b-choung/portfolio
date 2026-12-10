@@ -15,8 +15,8 @@ import PortfolioCaseStudy from "@/components/projects/case-studies/PortfolioCase
 import TwentyTwoPercentCaseStudy from "@/components/projects/case-studies/22PercentCaseStudy";
 import MangoPeaceCaseStudy from "@/components/projects/case-studies/MangoPeaceCaseStudy";
 
-// Every project now has an approved, bespoke case-study design (see
-// docs/references/projects/) — a lookup, not one giant conditional.
+// Every project now has an approved, bespoke case-study design — a lookup,
+// not one giant conditional.
 // GenericProjectDetail stays as the fallback layout for any future project
 // added without one yet.
 const CASE_STUDIES: Record<string, ComponentType<{ project: Project }>> = {
