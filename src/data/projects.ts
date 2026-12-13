@@ -119,7 +119,7 @@ export const projects: Project[] = [
       "Anthropic SDK",
     ],
     deployUrl: "https://minihub-b.netlify.app/",
-    githubUrl: "https://github.com/b-choung/minihub",
+    githubUrl: "https://github.com/b-choung/mini-hub",
     keywords: [
       "Rapid Prototyping",
       "AI Experiments",
