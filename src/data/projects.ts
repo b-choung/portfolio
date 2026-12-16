@@ -18,7 +18,9 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/b-choung/wobble-doodle",
     keywords: ["Tech Writing", "Personal Branding", "Knowledge Sharing"],
     period: "2026.12",
-    images: ["/images/projects/wobble-doodle.png"],
+    images: [
+      "https://github.com/user-attachments/assets/36534dbb-69a0-4d60-991f-9deb120f0e9d",
+    ],
   },
   {
     id: "regroove",
@@ -51,7 +53,9 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/b-choung/regroove",
     keywords: ["Personal Productivity", "Automation", "Data Parsing"],
     period: "2026.08",
-    images: ["/images/projects/regroove-doodle.png"],
+    images: [
+      "https://github.com/user-attachments/assets/d2146eba-8da0-432b-b415-4ad4ea1c41b2",
+    ],
   },
   {
     id: "googleform-autofill",
@@ -79,7 +83,9 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/b-choung/googleform-autofill",
     keywords: ["Workflow Automation", "Practical Tool", "Human-centered"],
     period: "2026.07 - 2026.11",
-    images: ["/images/projects/autofill-doodle.png"],
+    images: [
+      "https://github.com/user-attachments/assets/d9639e07-dcba-4a58-a286-e263c84cf78e",
+    ],
   },
   {
     id: "portfolio",
@@ -97,7 +103,9 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/b-choung/portfolio",
     keywords: ["Creative Development", "AI Collaboration", "Personal Branding"],
     period: "2026.05 – 진행 중",
-    images: ["/images/projects/portfolio-doodle.png"],
+    images: [
+      "https://github.com/user-attachments/assets/cdd6fc83-1ef7-4efa-b260-b9a50f1e5286",
+    ],
   },
   {
     id: "minihub",
@@ -126,7 +134,9 @@ export const projects: Project[] = [
       "AI-assisted Development",
     ],
     period: "2026.04 – 진행 중",
-    images: ["/images/projects/minihub-doodle.png"],
+    images: [
+      "https://github.com/user-attachments/assets/0f8f4400-9028-44eb-952a-340e931bed3a",
+    ],
   },
   {
     id: "tlona",
@@ -159,7 +169,9 @@ export const projects: Project[] = [
     ],
     keywords: ["Zero to One", "Architecture", "3D Experience", "Team Growth"],
     period: "2022.02 – 2024.09",
-    images: ["/images/projects/tlona-doodle.png"],
+    images: [
+      "https://github.com/user-attachments/assets/155394c3-dfb6-417b-9b17-6e53e3409da2",
+    ],
   },
   {
     id: "alice-admin",
@@ -186,7 +198,9 @@ export const projects: Project[] = [
     ],
     keywords: ["Legacy Modernization", "Complex UI", "Refactoring"],
     period: "2021.11 – 2022.02",
-    images: ["/images/projects/alice-doodle.png"],
+    images: [
+      "https://github.com/user-attachments/assets/91570416-7ba9-400c-9b9b-1353fa6f0a97",
+    ],
   },
   {
     id: "stockfolio",
@@ -204,7 +218,9 @@ export const projects: Project[] = [
     techStack: ["React", "JavaScript", "MobX", "styled-components"],
     keywords: ["Web Development", "UX Improvement", "Product Thinking"],
     period: "2021.08 – 2021.09",
-    images: ["/images/projects/stockfolio-doodle.png"],
+    images: [
+      "https://github.com/user-attachments/assets/d362873b-767a-491b-8d05-800a41d0bfc1",
+    ],
   },
   {
     id: "22percent",
@@ -224,7 +240,9 @@ export const projects: Project[] = [
       "https://github.com/wecode-bootcamp-korea/22-2nd-22percent-frontend",
     keywords: ["Fintech", "Data Visualization", "Financial UX"],
     period: "2021.07",
-    images: ["/images/projects/22percent-doodle.png"],
+    images: [
+      "https://github.com/user-attachments/assets/b3430422-288b-4ea5-940a-9c66ea68bcab",
+    ],
   },
   {
     id: "mango-peace",
@@ -245,6 +263,8 @@ export const projects: Project[] = [
       "https://github.com/wecode-bootcamp-korea/22-1st-mangoPeace-frontend",
     keywords: ["Location-based", "Map Interaction", "Everyday Utility"],
     period: "2021.07",
-    images: ["/images/projects/mango-doodle.png"],
+    images: [
+      "https://github.com/user-attachments/assets/84085213-fde7-426c-8ad4-e9f8c2e737f7",
+    ],
   },
 ];

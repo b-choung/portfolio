@@ -1,7 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  images: {
+    // Project thumbnails are hosted as GitHub user attachments.
+    remotePatterns: [new URL("https://github.com/user-attachments/assets/**")],
+  },
 };
 
 export default nextConfig;
