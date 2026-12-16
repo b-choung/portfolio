@@ -69,7 +69,8 @@ export default function MinihubCaseStudy({ project }: { project: Project }) {
             heading="A bunch of little things."
           >
             <Image
-              src="/images/visualizations/minihub-1.svg"
+              src="https://github.com/user-attachments/assets/2a0adc69-7750-42ab-a549-6250f323a360"
+              unoptimized
               alt="MiniHub에 등록된 미니앱들의 목록과 각 앱의 설명을 보여주는 화면 다이어그램"
               width={340}
               height={225}

@@ -63,7 +63,8 @@ export default function TlonaCaseStudy({ project }: { project: Project }) {
             </ProjectBodyText>
 
             <Image
-              src="/images/visualizations/from-zero-to-launch.svg"
+              src="https://github.com/user-attachments/assets/f21f4bdb-9f62-467e-9d63-8660d2c89d60"
+              unoptimized
               alt="Application(Next.js) 아래로 Routing, State & Data(Recoil, SWR), Shared UI가 나뉘는 구조 다이어그램"
               width={340}
               height={225}
@@ -86,14 +87,16 @@ export default function TlonaCaseStudy({ project }: { project: Project }) {
               있도록 했습니다.
             </ProjectBodyText>
             <Image
-              src="/images/visualizations/tlona-2.svg"
+              src="https://github.com/user-attachments/assets/926c44aa-7923-478b-ad26-19e5417dff23"
+              unoptimized
               alt="3D 아바타 커스터마이징과 애니메이션 인터랙션을 구현한 화면 다이어그램"
               width={340}
               height={225}
               className="w-full max-w-100 h-auto"
             />
             <Image
-              src="/images/visualizations/tlona-3.svg"
+              src="https://github.com/user-attachments/assets/81617df0-8be6-488c-9cac-5b7e65026df7"
+              unoptimized
               alt="Ready Player Me SDK를 연동해 아바타 생성·편집 플로우를 구축한 화면 다이어그램"
               width={340}
               height={225}
@@ -114,7 +117,8 @@ export default function TlonaCaseStudy({ project }: { project: Project }) {
               않고 사용성과 인터랙션을 개선할 수 있는 방향을 고민했습니다.
             </ProjectBodyText>
             <Image
-              src="/images/visualizations/tlona-ex.svg"
+              src="https://github.com/user-attachments/assets/d069edcf-f68f-4ec4-83ac-6b8905a95a3d"
+              unoptimized
               alt="Framer Motion과 React Spring을 활용해 화면 전환과 다양한 UI 인터랙션을 구현하고, i18next 기반의 다국어 지원 구조를 구축한 화면 다이어그램"
               width={340}
               height={225}
@@ -135,7 +139,8 @@ export default function TlonaCaseStudy({ project }: { project: Project }) {
               고민했습니다.
             </ProjectBodyText>
             <Image
-              src="/images/visualizations/tlona-4.svg"
+              src="https://github.com/user-attachments/assets/d7a2d76d-deb7-4878-946c-b69a063f4a94"
+              unoptimized
               alt="React Table을 활용해 데이터 중심의 관리 인터페이스를 구성하고, Chart.js를 통해 숫자와 텍스트로 이루어진 정보를 시각화한 화면 다이어그램"
               width={340}
               height={225}
@@ -157,7 +162,8 @@ export default function TlonaCaseStudy({ project }: { project: Project }) {
               서비스의 전반적인 품질을 관리했습니다.
             </ProjectBodyText>
             <Image
-              src="/images/visualizations/tlona-5.svg"
+              src="https://github.com/user-attachments/assets/265ccf96-2c20-4259-acdf-57abed9d5870"
+              unoptimized
               alt="반응형 레이아웃과 크로스 브라우징 대응을 통해 다양한 사용자 환경을 고려하고, 지속적인 퍼포먼스 최적화를 진행한 화면 다이어그램"
               width={340}
               height={225}
@@ -188,7 +194,8 @@ export default function TlonaCaseStudy({ project }: { project: Project }) {
               사람이 다시 가르치는 구조가 자리 잡았습니다.
             </ProjectBodyText>
             <Image
-              src="/images/visualizations/tlona-6.svg"
+              src="https://github.com/user-attachments/assets/f906bd5a-dd6f-4815-968a-8f0cf6c9b027"
+              unoptimized
               alt="개발자가 늘어날수록 개인의 이해와 판단에만 의존하지 않는 개발 환경을 위해 개발 가이드와 기술적 의사결정을 문서화하고, 새로운 기술 도입을 위한 PoC와 코드 리뷰를 진행한 화면 다이어그램"
               width={340}
               height={225}

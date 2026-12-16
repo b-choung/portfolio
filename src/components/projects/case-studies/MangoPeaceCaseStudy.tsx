@@ -78,7 +78,8 @@ export default function MangoPeaceCaseStudy({ project }: { project: Project }) {
               데 집중했습니다.
             </ProjectBodyText>
             <Image
-              src="/images/visualizations/mangopeace-1.svg"
+              src="https://github.com/user-attachments/assets/e06cd8f6-d575-4ece-a322-41899f0a2813"
+              unoptimized
               alt="KakaoMap API를 활용해 매장의 위치 데이터를 지도 위에 시각화한 화면 다이어그램"
               width={340}
               height={225}
@@ -113,7 +114,8 @@ export default function MangoPeaceCaseStudy({ project }: { project: Project }) {
               수 있다는 점을 고려했습니다.
             </ProjectBodyText>
             <Image
-              src="/images/visualizations/mangopeace-2.svg"
+              src="https://github.com/user-attachments/assets/800f173b-1574-4c1f-9cdb-155d22ff9657"
+              unoptimized
               alt="검색어를 입력할 때마다 API 요청이 발생하는 대신, 디바운싱을 적용해 일정 시간 동안 추가 입력이 없을 때 검색 요청을 실행하도록 구현한 화면 다이어그램"
               width={340}
               height={225}

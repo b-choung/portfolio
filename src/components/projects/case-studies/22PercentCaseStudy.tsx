@@ -80,7 +80,8 @@ export default function TwentyTwoPercentCaseStudy({
               경험이 달라질 수 있다는 점에 주목했습니다.
             </ProjectBodyText>
             <Image
-              src="/images/visualizations/22percent-1.svg"
+              src="https://github.com/user-attachments/assets/48299bea-d05a-4307-ad45-2d4aa3567b7d"
+              unoptimized
               alt="로그인한 사용자별 투자 현황을 원형 차트와 레이블을 활용해 시각화한 화면 다이어그램"
               width={340}
               height={225}
@@ -100,7 +101,8 @@ export default function TwentyTwoPercentCaseStudy({
               반복적인 구현을 줄일 수 있는 구조를 고민했습니다.
             </ProjectBodyText>
             <Image
-              src="/images/visualizations/22percent-2.svg"
+              src="https://github.com/user-attachments/assets/59a538c7-8d21-4b97-baa4-043b890e80e4"
+              unoptimized
               alt="여러 금융 상품을 일관된 형태로 제공할 수 있도록 재사용 가능한 상품 카드 컴포넌트를 설계한 화면 다이어그램"
               width={340}
               height={225}
