@@ -21,7 +21,7 @@ const WORK_PRINCIPLES: WorkPrinciple[] = [
     description:
       "주어진 요구사항을 그대로 구현하기 전에, 어떤 문제를 해결하려는 것인지 먼저 이해합니다.",
     background: "butter",
-    illustration: "/images/about/how-i-work/ask-why.svg",
+    illustration: "/doodles/ask-why.svg",
   },
   {
     id: "make-it-clear",
@@ -30,7 +30,7 @@ const WORK_PRINCIPLES: WorkPrinciple[] = [
     description:
       "복잡한 문제를 작은 단위로 나누고, 함께 일하는 사람이 이해할 수 있는 구조로 정리합니다.",
     background: "lavender",
-    illustration: "/images/about/how-i-work/make-it-clear.svg",
+    illustration: "/doodles/make-it-clear.svg",
   },
   {
     id: "build-with-care",
@@ -39,7 +39,7 @@ const WORK_PRINCIPLES: WorkPrinciple[] = [
     description:
       "현재의 요구사항을 충족하면서도 다음 변화에 유연하게 대응할 수 있는 코드를 작성합니다.",
     background: "lime",
-    illustration: "/images/about/how-i-work/build-with-care.svg",
+    illustration: "/doodles/build-with-care.svg",
   },
   {
     id: "make-it-better",
@@ -48,7 +48,7 @@ const WORK_PRINCIPLES: WorkPrinciple[] = [
     description:
       "구현을 끝으로 생각하지 않습니다. 결과를 검토하고 피드백을 통해 더 나은 방법을 찾아갑니다.",
     background: "peach",
-    illustration: "/images/about/how-i-work/make-it-better.svg",
+    illustration: "/doodles/make-it-better.svg",
   },
 ];
 
@@ -67,7 +67,7 @@ export default function HowIWorkSection() {
           <Eyebrow className="shrink-0">HOW I WORK</Eyebrow>
           <div className="h-px bg-border flex-1" aria-hidden="true" />
           <Image
-            src="/images/about/how-i-work/sparkle-butter.svg"
+            src="/doodles/sparkle-butter.svg"
             alt=""
             aria-hidden="true"
             width={40}
@@ -81,7 +81,7 @@ export default function HowIWorkSection() {
           <span className="relative inline-block">
             my curiosity.
             <Image
-              src="/images/about/how-i-work/underline-lavender.svg"
+              src="/doodles/underline-lavender.svg"
               alt=""
               aria-hidden="true"
               width={220}
@@ -104,7 +104,7 @@ export default function HowIWorkSection() {
 
       <div className="flex items-center justify-center gap-2.5 mt-8 md:mt-10">
         <Image
-          src="/images/about/how-i-work/arrow-loop.svg"
+          src="/doodles/arrow-loop.svg"
           alt=""
           aria-hidden="true"
           width={100}

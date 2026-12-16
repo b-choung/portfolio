@@ -69,7 +69,7 @@ src/
 ```
 
 콘텐츠 수정은 대부분 `src/data/` 파일 편집만으로 가능합니다.
-이력서를 교체할 때는 `public/resume/`의 PDF를 바꾸고 `src/data/resume.ts`의 경로와 파일명을 함께 수정합니다.
+이력서를 교체할 때는 `public/attachments/resume/`의 PDF를 바꾸고 `src/data/resume.ts`의 경로와 파일명을 함께 수정합니다.
 
 ## 작업 전 참고 문서
 
