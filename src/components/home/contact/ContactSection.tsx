@@ -89,6 +89,7 @@ export default function ContactSection() {
           <Image
             src="/doodles/doodle-laptop-coffee.png"
             alt=""
+            loading="eager"
             width={594}
             height={321}
             className="w-full max-w-75 sm:max-w-95 md:max-w-125 h-auto"
