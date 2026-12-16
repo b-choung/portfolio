@@ -4,6 +4,6 @@
  * replacing the file only means updating one place.
  */
 export const resume = {
-  href: "/resume/bchoung_frontend.pdf",
+  href: "/attachments/resume/bchoung_frontend.pdf",
   filename: "bchoung_frontend.pdf",
 };

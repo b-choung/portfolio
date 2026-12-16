@@ -22,7 +22,7 @@ export default function ResumeDownloadSection() {
     <SectionWrapper paddingTop="md:pt-0" paddingBottom="pb-10 md:pb-12">
       <div className="grid grid-cols-[auto_1fr] sm:grid-cols-[auto_1fr_auto] items-center gap-x-6 sm:gap-x-8 gap-y-4 py-6 border-b border-border">
         <Image
-          src="/images/resume/resume-compact.svg"
+          src="/doodles/resume-compact.svg"
           alt=""
           aria-hidden="true"
           width={120}

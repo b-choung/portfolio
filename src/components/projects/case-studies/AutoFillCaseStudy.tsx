@@ -75,7 +75,8 @@ export default function AutoFillCaseStudy({ project }: { project: Project }) {
               구성했습니다.
             </ProjectBodyText>
             <Image
-              src="/images/visualizations/autofill-1.svg"
+              src="https://github.com/user-attachments/assets/972e2188-6f3a-47b9-81d3-1c1f95b92ace"
+              unoptimized
               alt="엑셀 파일을 업로드하면 데이터를 파싱하고, Google Form의 구조를 분석해 각 입력 필드에 적합한 데이터를 매칭하도록 구현한 화면 다이어그램"
               width={340}
               height={225}

@@ -58,7 +58,8 @@ export default function AliceAdminCaseStudy({ project }: { project: Project }) {
               환경을 만드는 것을 목표로 삼았습니다.
             </ProjectBodyText>
             <Image
-              src="/images/visualizations/alice-1.svg"
+              src="https://github.com/user-attachments/assets/ae8bb8a2-1033-4570-ae99-642b764d3f40"
+              unoptimized
               alt="기존 Java 기반의 AR 네비게이션 어드민은 복잡한 코드베이스로 인해 기능 수정과 확장에 어려움이 있었고, 지도상의 위치와 경로를 다루는 서비스임에도 텍스트와 테이블 중심의 인터페이스로 구성되어 있어 공간 정보를 직관적으로 파악하기 어려웠던 화면 다이어그램"
               width={340}
               height={225}
@@ -79,7 +80,8 @@ export default function AliceAdminCaseStudy({ project }: { project: Project }) {
               개발 구조를 구축하는 데 집중했습니다.
             </ProjectBodyText>
             <Image
-              src="/images/visualizations/alice-2.svg"
+              src="https://github.com/user-attachments/assets/a9f4968c-ae07-43b0-bef7-23b7018b91dc"
+              unoptimized
               alt="기존 서비스의 기능과 데이터 흐름을 파악하고, React 기반의 프론트엔드 구조를 처음부터 다시 설계하여 Recoil을 활용해 페이지와 컴포넌트 간 상태를 관리하고, 복잡한 관리 기능을 역할에 따라 분리한 화면 다이어그램"
               width={340}
               height={225}
@@ -101,7 +103,8 @@ export default function AliceAdminCaseStudy({ project }: { project: Project }) {
               직관적으로 확인할 수 있는 관리 환경으로 전환했습니다.
             </ProjectBodyText>
             <Image
-              src="/images/visualizations/alice-3.svg"
+              src="https://github.com/user-attachments/assets/98487fbd-c3ad-44fb-af3a-34c528ece2d4"
+              unoptimized
               alt="AR 네비게이션의 핵심 데이터인 POI와 경로를 지도 위에 시각화하고, 데이터와 화면의 상태를 연결하는 인터랙션을 구현한 화면 다이어그램"
               width={340}
               height={225}
@@ -121,7 +124,8 @@ export default function AliceAdminCaseStudy({ project }: { project: Project }) {
               운영자가 원하는 정보를 탐색하고 관리하는 전체 흐름을 고려했습니다.
             </ProjectBodyText>
             <Image
-              src="/images/visualizations/alice-4.svg"
+              src="https://github.com/user-attachments/assets/bda27f03-4180-405f-abf0-9c8fa0ceb94d"
+              unoptimized
               alt="운영자가 AR POI, 경로, 사용자 정보를 효율적으로 관리할 수 있도록 각 기능의 인터페이스와 상태 기반 인터랙션을 설계하고, 데이터의 양이 많아져도 필요한 정보를 빠르게 찾을 수 있도록 필터, 정렬, 검색 기능을 구현한 화면 다이어그램"
               width={340}
               height={225}
@@ -143,7 +147,8 @@ export default function AliceAdminCaseStudy({ project }: { project: Project }) {
               지속적으로 관리하고 발전시킬 수 있는 서비스의 품질을 고려했습니다.
             </ProjectBodyText>
             <Image
-              src="/images/visualizations/alice-5.svg"
+              src="https://github.com/user-attachments/assets/cd916b9b-5489-44d5-9e88-53b913dc24ad"
+              unoptimized
               alt="여러 관리 페이지에서 반복되는 UI 요소를 공통 컴포넌트로 설계해 페이지 간 시각적·기능적 일관성을 확보하고, 중복 구현을 줄이고, 공통 요소의 변경을 보다 효율적으로 관리할 수 있는 구조를 구축하며, 반응형 레이아웃과 크로스 브라우징 대응, 렌더링 최적화를 통해 다양한 환경에서 안정적으로 동작하는 관리 인터페이스를 구현한 화면 다이어그램"
               width={340}
               height={225}

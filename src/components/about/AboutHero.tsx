@@ -3,7 +3,7 @@ import SectionWrapper from "@/components/common/SectionWrapper";
 import ProfileScrapbook from "./ProfileScrapbook";
 
 const LIME_HIGHLIGHT_STYLE: React.CSSProperties = {
-  backgroundImage: "url(/images/about/doodles/highlight-lime.svg)",
+  backgroundImage: "url(/doodles/highlight-lime.svg)",
   backgroundRepeat: "no-repeat",
   backgroundSize: "100% 58%",
   backgroundPosition: "0 78%",
@@ -23,7 +23,7 @@ export default function AboutHero() {
               A Little About Me
             </p>
             <Image
-              src="/images/about/doodles/underline-lavender.svg"
+              src="/doodles/underline-lavender-about.svg"
               alt=""
               aria-hidden="true"
               width={240}
@@ -38,7 +38,7 @@ export default function AboutHero() {
             <br />
             <span className="relative inline-block isolate">
               <Image
-                src="/images/about/doodles/highlight-lavender.svg"
+                src="/doodles/highlight-lavender.svg"
                 alt=""
                 aria-hidden="true"
                 width={400}
@@ -47,7 +47,7 @@ export default function AboutHero() {
               />
               curious maker.
               <Image
-                src="/images/about/doodles/accent-rays.svg"
+                src="/doodles/accent-rays.svg"
                 alt=""
                 aria-hidden="true"
                 width={48}
@@ -63,7 +63,7 @@ export default function AboutHero() {
             <span className="relative inline-block">
               a little bit of whimsy.
               <Image
-                src="/images/about/doodles/underline-lavender.svg"
+                src="/doodles/underline-lavender-about.svg"
                 alt=""
                 aria-hidden="true"
                 width={240}
@@ -104,7 +104,7 @@ export default function AboutHero() {
       </div>
 
       <Image
-        src="/images/about/doodles/divider-wave.svg"
+        src="/doodles/divider-wave.svg"
         alt=""
         aria-hidden="true"
         width={720}

@@ -79,7 +79,8 @@ export default function PortfolioCaseStudy({ project }: { project: Project }) {
               서로 다른 요소들이 하나의 브랜드처럼 느껴지도록 구성했습니다.
             </ProjectBodyText>
             <Image
-              src="/images/visualizations/portfolio-1.svg"
+              src="https://github.com/user-attachments/assets/21c6405b-284b-4d06-8eb8-3e8567980185"
+              unoptimized
               alt="포트폴리오 웹사이트의 시각적 방향성을 보여주는 화면 다이어그램. 따뜻한 종이 질감의 컬러, 부드러운 파스텔 포인트, 손으로 그린 듯한 일러스트와 타이포그래피를 활용해 Playful Editorial이라는 시각적 방향성을 구체화함."
               width={340}
               height={225}
@@ -133,7 +134,8 @@ export default function PortfolioCaseStudy({ project }: { project: Project }) {
               방향이 적절한지를 판단하는 일은 여전히 제 몫이었습니다.
             </ProjectBodyText>
             <Image
-              src="/images/visualizations/portfolio-2.svg"
+              src="https://github.com/user-attachments/assets/37fbf3c7-fdc5-46ae-8045-be0aac3e997e"
+              unoptimized
               alt="AI를 활용해 브랜드 콘셉트와 디자인 방향을 탐색하고, 화면 구성과 콘텐츠를 구체화하며, 원하는 디자인을 시각적인 레퍼런스로 발전시키고, 이를 구현 프롬프트와 개발 지침으로 정리해 Claude Code를 활용한 개발 과정으로 연결하고, 구현된 화면이 처음 의도한 디자인과 일치하는지 비교하고, 레이아웃과 타이포그래피, 그래픽 요소의 차이를 하나씩 검토하며 결과물을 다듬는 과정을 보여주는 화면 다이어그램"
               width={340}
               height={225}

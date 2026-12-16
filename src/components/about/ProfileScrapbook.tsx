@@ -28,7 +28,7 @@ export default function ProfileScrapbook() {
 
       {/* Sparkle doodles framing the photo */}
       <Image
-        src="/images/about/doodles/sparkle-butter.svg"
+        src="/doodles/sparkle-butter-about.svg"
         alt=""
         aria-hidden="true"
         width={48}
@@ -36,7 +36,7 @@ export default function ProfileScrapbook() {
         className="absolute -top-3 -right-3 w-8 md:w-10 h-auto pointer-events-none rotate-6"
       />
       <Image
-        src="/images/about/doodles/sparkle-lavender.svg"
+        src="/doodles/sparkle-lavender.svg"
         alt=""
         aria-hidden="true"
         width={48}
@@ -54,7 +54,7 @@ export default function ProfileScrapbook() {
         style={{ transform: "rotate(4deg)" }}
       >
         <Image
-          src="/images/about/doodles/heart-peach.svg"
+          src="/doodles/heart-peach.svg"
           alt=""
           aria-hidden="true"
           width={40}

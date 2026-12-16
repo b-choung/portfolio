@@ -148,7 +148,8 @@ export default function WobbleDoodleCaseStudy({
               환경을 구축했습니다.
             </ProjectBodyText>
             <Image
-              src="/images/visualizations/wd-1.svg"
+              src="https://github.com/user-attachments/assets/59cff6a7-6510-4c78-92ec-6c0c13ceb205"
+              unoptimized
               alt="블로그에 글을 작성하고 GitHub에 변경 사항을 반영하면, Vercel과 연동된 자동 배포 환경을 통해 새로운 콘텐츠가 웹에 게시되는 워크플로우를 보여주는 화면 다이어그램"
               width={340}
               height={225}
@@ -187,7 +188,8 @@ export default function WobbleDoodleCaseStudy({
               기준을 바탕으로 함께 결과물을 만들어 가는 방식을 탐색했습니다.
             </ProjectBodyText>
             <Image
-              src="/images/visualizations/wd-2.svg"
+              src="https://github.com/user-attachments/assets/b6b5f9d5-f2fa-4750-ae1c-a03f1b9af198"
+              unoptimized
               alt="AI에게 곧바로 구현을 요청하기보다, 제가 원하는 결과물이 무엇인지 AI와 함께 구체화하는 과정부터 시작하고, 이를 실제 개발에 활용할 수 있는 구현 프롬프트로 정리하며, 구현 과정에서는 결과물이 처음 의도한 방향과 일치하는지 검토하고, 필요한 부분을 다시 구체화하며 완성도를 높이는 과정을 보여주는 화면 다이어그램"
               width={340}
               height={225}

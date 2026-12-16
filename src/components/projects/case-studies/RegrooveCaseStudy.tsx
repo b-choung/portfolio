@@ -85,7 +85,8 @@ export default function RegrooveCaseStudy({ project }: { project: Project }) {
               중앙값 2.8초(평균 3.1초)로 줄었습니다.
             </ProjectBodyText>
             <Image
-              src="/images/visualizations/regroove-1.svg"
+              src="https://github.com/user-attachments/assets/aa376f52-245b-4361-9b13-2fb3b2cd5a67"
+              unoptimized
               alt="Cheerio를 활용해 페이지를 파싱하고, JSON-LD와 Open Graph 메타데이터에서 정보를 우선적으로 추출하고, 부족한 정보는 Claude API를 통해 보완하며, 자동 추출이 어려운 경우에는 수동으로 입력할 수 있도록 폴백 구조를 설계한 화면 다이어그램"
               width={340}
               height={225}
@@ -111,7 +112,8 @@ export default function RegrooveCaseStudy({ project }: { project: Project }) {
               이 파서에서 LLM의 실제 역할은 요구 기술 추출이었습니다.
             </ProjectBodyText>
             <Image
-              src="/images/visualizations/regroove-2.svg"
+              src="https://github.com/user-attachments/assets/fa02d0ff-ab6f-4c98-a1e3-5b062694be2f"
+              unoptimized
               alt="원인을 분석해 보니 메타데이터 추출 로직의 한계와 실제 정보 보완 여부에 관계없이 LLM 사용으로 기록되는 측정 방식에 문제가 있었고, 측정 로직을 개선하고 원티드 채용 공고 20건을 대상으로 다시 테스트한 화면 다이어그램"
               width={340}
               height={225}

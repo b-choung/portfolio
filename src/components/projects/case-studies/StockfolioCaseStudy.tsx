@@ -57,7 +57,8 @@ export default function StockfolioCaseStudy({ project }: { project: Project }) {
               있는 방식으로 개선할 것을 제안했습니다.
             </ProjectBodyText>
             <Image
-              src="/images/visualizations/stockfolio-1.svg"
+              src="https://github.com/user-attachments/assets/5deb6180-8249-4b12-87e2-6eb735a5edc7"
+              unoptimized
               alt="한 번에 많은 정보를 입력해야 하는 기존 방식과 단계별 입력 방식의 차이를 표현하는 Before & After 일러스트."
               width={340}
               height={225}
@@ -79,7 +80,8 @@ export default function StockfolioCaseStudy({ project }: { project: Project }) {
               그 기능을 이용하는 과정까지 고민한 경험이었습니다.
             </ProjectBodyText>
             <Image
-              src="/images/visualizations/stockfolio-2.svg"
+              src="https://github.com/user-attachments/assets/47493eef-96f6-41d9-816d-ea788eaa46bc"
+              unoptimized
               alt="MobX를 활용해 각 단계의 폼 데이터를 관리하고, 여러 화면에 걸쳐 입력 과정이 자연스럽게 이어지도록 구현한 화면 다이어그램."
               width={340}
               height={225}
@@ -99,7 +101,8 @@ export default function StockfolioCaseStudy({ project }: { project: Project }) {
               있도록 입력 과정의 안정성을 고려했습니다.
             </ProjectBodyText>
             <Image
-              src="/images/visualizations/stockfolio-3.svg"
+              src="https://github.com/user-attachments/assets/75eb19f6-2359-447a-8f3d-9284c47033f7"
+              unoptimized
               alt="채용 지원 과정에서 필요한 로그인 UX를 개선하고, FormData를 활용한 파일 업로드 기능을 구현하여 텍스트 입력뿐 아니라 인증과 파일 제출까지 이어지는 지원 과정이 원활하게 동작하도록 각 기능을 연결한 화면 다이어그램."
               width={340}
               height={225}
@@ -119,7 +122,8 @@ export default function StockfolioCaseStudy({ project }: { project: Project }) {
               줄이고, 페이지 간 시각적·기능적 일관성을 확보했습니다.
             </ProjectBodyText>
             <Image
-              src="/images/visualizations/stockfolio-4.svg"
+              src="https://github.com/user-attachments/assets/b5fb3946-f514-41da-bf9c-631e9a6c8b24"
+              unoptimized
               alt="기업의 정보를 전달하는 랜딩 페이지와 채용 페이지에 캐러셀, 모달 등 다양한 인터랙티브 UI를 구현하고, 여러 화면에서 반복되는 UI 요소는 공통 컴포넌트로 설계해 코드의 중복을 줄이고, 페이지 간 시각적·기능적 일관성을 확보한 화면 다이어그램."
               width={340}
               height={225}
